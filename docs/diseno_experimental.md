@@ -14,7 +14,7 @@ La caracterización química corresponde a un solo lote por fruta. Las tres mues
 
 ## Cronología
 
-La siembra se registró el 5 de octubre de 2026 y la primera aplicación se consignó para el lunes 19 de octubre. Queda pendiente establecer si la medición E01 ocurrió antes o después de esa aplicación.
+El investigador confirmó la siembra el 5 de octubre de 2026, la primera aplicación el lunes 19 de octubre y la cosecha el 24 de noviembre, a los 50 días después de la siembra. La frecuencia de aplicación es semanal, cada lunes. Queda pendiente establecer si E01 ocurrió antes o después de la primera aplicación. La altura de planta y el diámetro del bulbo se registran en milímetros.
 
 | Evaluación | Fecha | DDS |
 |---|---|---:|
@@ -25,6 +25,15 @@ La siembra se registró el 5 de octubre de 2026 y la primera aplicación se cons
 | E05 | 2026-11-08 | 34 |
 | E06 | 2026-11-13 | 39 |
 
-Los DDS son la diferencia en días calendario entre la medición y la siembra. La cosecha informada para el 24 de octubre es anterior a E03–E06. El programa conserva esa fecha en la configuración y deja la fecha de cosecha por planta como `NA` hasta contar con evidencia validada.
+Los DDS son la diferencia en días calendario entre la medición y la siembra. El proceso usa el 24 de noviembre como fecha global confirmada de cosecha cuando la ficha carece de una fecha individual. Una fecha en ficha que difiera de la global se conserva y se señala para revisión.
 
-Para revisar el cronograma se generaron cuatro lunes teóricos hasta el final de las evaluaciones (19 y 26 de octubre, 2 y 9 de noviembre). El resultado contiene 108 eventos programados en las 27 unidades factoriales. Se requiere evidencia de campo por unidad y fecha para confirmar una aplicación.
+| Aplicación teórica | Fecha | DDS |
+|---|---|---:|
+| 1 | 2026-10-19 | 14 |
+| 2 | 2026-10-26 | 21 |
+| 3 | 2026-11-02 | 28 |
+| 4 | 2026-11-09 | 35 |
+| 5 | 2026-11-16 | 42 |
+| 6 | 2026-11-23 | 49 |
+
+Las seis fechas generan 162 eventos programados en las 27 unidades factoriales. La fecha inicial tiene confirmación general del investigador. El estado de cada evento se confirma mediante evidencia por unidad y fecha. La aplicación del 23 de noviembre requiere confirmación específica.

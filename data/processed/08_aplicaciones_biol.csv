@@ -1,109 +1,163 @@
 id_aplicacion,id_ue,fecha,dds,dosis_ml_l,volumen_solucion_ml,metodo_aplicacion,estado_aplicacion,observaciones
-T1C1R1-2026-10-19,T1C1R1,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R1-2026-10-26,T1C1R1,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R1-2026-11-02,T1C1R1,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R1-2026-11-09,T1C1R1,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R2-2026-10-19,T1C1R2,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R2-2026-10-26,T1C1R2,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R2-2026-11-02,T1C1R2,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R2-2026-11-09,T1C1R2,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R3-2026-10-19,T1C1R3,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R3-2026-10-26,T1C1R3,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R3-2026-11-02,T1C1R3,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C1R3-2026-11-09,T1C1R3,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R1-2026-10-19,T1C2R1,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R1-2026-10-26,T1C2R1,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R1-2026-11-02,T1C2R1,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R1-2026-11-09,T1C2R1,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R2-2026-10-19,T1C2R2,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R2-2026-10-26,T1C2R2,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R2-2026-11-02,T1C2R2,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R2-2026-11-09,T1C2R2,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R3-2026-10-19,T1C2R3,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R3-2026-10-26,T1C2R3,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R3-2026-11-02,T1C2R3,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C2R3-2026-11-09,T1C2R3,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R1-2026-10-19,T1C3R1,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R1-2026-10-26,T1C3R1,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R1-2026-11-02,T1C3R1,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R1-2026-11-09,T1C3R1,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R2-2026-10-19,T1C3R2,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R2-2026-10-26,T1C3R2,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R2-2026-11-02,T1C3R2,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R2-2026-11-09,T1C3R2,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R3-2026-10-19,T1C3R3,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R3-2026-10-26,T1C3R3,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R3-2026-11-02,T1C3R3,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T1C3R3-2026-11-09,T1C3R3,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R1-2026-10-19,T2C1R1,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R1-2026-10-26,T2C1R1,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R1-2026-11-02,T2C1R1,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R1-2026-11-09,T2C1R1,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R2-2026-10-19,T2C1R2,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R2-2026-10-26,T2C1R2,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R2-2026-11-02,T2C1R2,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R2-2026-11-09,T2C1R2,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R3-2026-10-19,T2C1R3,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R3-2026-10-26,T2C1R3,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R3-2026-11-02,T2C1R3,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C1R3-2026-11-09,T2C1R3,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R1-2026-10-19,T2C2R1,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R1-2026-10-26,T2C2R1,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R1-2026-11-02,T2C2R1,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R1-2026-11-09,T2C2R1,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R2-2026-10-19,T2C2R2,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R2-2026-10-26,T2C2R2,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R2-2026-11-02,T2C2R2,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R2-2026-11-09,T2C2R2,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R3-2026-10-19,T2C2R3,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R3-2026-10-26,T2C2R3,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R3-2026-11-02,T2C2R3,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C2R3-2026-11-09,T2C2R3,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R1-2026-10-19,T2C3R1,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R1-2026-10-26,T2C3R1,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R1-2026-11-02,T2C3R1,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R1-2026-11-09,T2C3R1,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R2-2026-10-19,T2C3R2,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R2-2026-10-26,T2C3R2,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R2-2026-11-02,T2C3R2,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R2-2026-11-09,T2C3R2,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R3-2026-10-19,T2C3R3,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R3-2026-10-26,T2C3R3,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R3-2026-11-02,T2C3R3,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T2C3R3-2026-11-09,T2C3R3,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R1-2026-10-19,T3C1R1,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R1-2026-10-26,T3C1R1,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R1-2026-11-02,T3C1R1,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R1-2026-11-09,T3C1R1,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R2-2026-10-19,T3C1R2,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R2-2026-10-26,T3C1R2,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R2-2026-11-02,T3C1R2,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R2-2026-11-09,T3C1R2,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R3-2026-10-19,T3C1R3,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R3-2026-10-26,T3C1R3,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R3-2026-11-02,T3C1R3,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C1R3-2026-11-09,T3C1R3,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R1-2026-10-19,T3C2R1,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R1-2026-10-26,T3C2R1,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R1-2026-11-02,T3C2R1,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R1-2026-11-09,T3C2R1,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R2-2026-10-19,T3C2R2,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R2-2026-10-26,T3C2R2,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R2-2026-11-02,T3C2R2,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R2-2026-11-09,T3C2R2,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R3-2026-10-19,T3C2R3,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R3-2026-10-26,T3C2R3,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R3-2026-11-02,T3C2R3,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C2R3-2026-11-09,T3C2R3,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R1-2026-10-19,T3C3R1,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R1-2026-10-26,T3C3R1,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R1-2026-11-02,T3C3R1,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R1-2026-11-09,T3C3R1,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R2-2026-10-19,T3C3R2,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R2-2026-10-26,T3C3R2,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R2-2026-11-02,T3C3R2,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R2-2026-11-09,T3C3R2,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R3-2026-10-19,T3C3R3,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R3-2026-10-26,T3C3R3,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R3-2026-11-02,T3C3R3,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
-T3C3R3-2026-11-09,T3C3R3,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la última evaluación.
+T1C1R1-2026-10-19,T1C1R1,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R1-2026-10-26,T1C1R1,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R1-2026-11-02,T1C1R1,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R1-2026-11-09,T1C1R1,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R1-2026-11-16,T1C1R1,2026-11-16,42,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R1-2026-11-23,T1C1R1,2026-11-23,49,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T1C1R2-2026-10-19,T1C1R2,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R2-2026-10-26,T1C1R2,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R2-2026-11-02,T1C1R2,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R2-2026-11-09,T1C1R2,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R2-2026-11-16,T1C1R2,2026-11-16,42,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R2-2026-11-23,T1C1R2,2026-11-23,49,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T1C1R3-2026-10-19,T1C1R3,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R3-2026-10-26,T1C1R3,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R3-2026-11-02,T1C1R3,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R3-2026-11-09,T1C1R3,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R3-2026-11-16,T1C1R3,2026-11-16,42,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C1R3-2026-11-23,T1C1R3,2026-11-23,49,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T1C2R1-2026-10-19,T1C2R1,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R1-2026-10-26,T1C2R1,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R1-2026-11-02,T1C2R1,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R1-2026-11-09,T1C2R1,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R1-2026-11-16,T1C2R1,2026-11-16,42,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R1-2026-11-23,T1C2R1,2026-11-23,49,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T1C2R2-2026-10-19,T1C2R2,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R2-2026-10-26,T1C2R2,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R2-2026-11-02,T1C2R2,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R2-2026-11-09,T1C2R2,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R2-2026-11-16,T1C2R2,2026-11-16,42,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R2-2026-11-23,T1C2R2,2026-11-23,49,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T1C2R3-2026-10-19,T1C2R3,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R3-2026-10-26,T1C2R3,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R3-2026-11-02,T1C2R3,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R3-2026-11-09,T1C2R3,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R3-2026-11-16,T1C2R3,2026-11-16,42,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C2R3-2026-11-23,T1C2R3,2026-11-23,49,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T1C3R1-2026-10-19,T1C3R1,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R1-2026-10-26,T1C3R1,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R1-2026-11-02,T1C3R1,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R1-2026-11-09,T1C3R1,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R1-2026-11-16,T1C3R1,2026-11-16,42,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R1-2026-11-23,T1C3R1,2026-11-23,49,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T1C3R2-2026-10-19,T1C3R2,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R2-2026-10-26,T1C3R2,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R2-2026-11-02,T1C3R2,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R2-2026-11-09,T1C3R2,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R2-2026-11-16,T1C3R2,2026-11-16,42,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R2-2026-11-23,T1C3R2,2026-11-23,49,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T1C3R3-2026-10-19,T1C3R3,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R3-2026-10-26,T1C3R3,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R3-2026-11-02,T1C3R3,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R3-2026-11-09,T1C3R3,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R3-2026-11-16,T1C3R3,2026-11-16,42,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T1C3R3-2026-11-23,T1C3R3,2026-11-23,49,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T2C1R1-2026-10-19,T2C1R1,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R1-2026-10-26,T2C1R1,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R1-2026-11-02,T2C1R1,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R1-2026-11-09,T2C1R1,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R1-2026-11-16,T2C1R1,2026-11-16,42,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R1-2026-11-23,T2C1R1,2026-11-23,49,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T2C1R2-2026-10-19,T2C1R2,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R2-2026-10-26,T2C1R2,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R2-2026-11-02,T2C1R2,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R2-2026-11-09,T2C1R2,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R2-2026-11-16,T2C1R2,2026-11-16,42,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R2-2026-11-23,T2C1R2,2026-11-23,49,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T2C1R3-2026-10-19,T2C1R3,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R3-2026-10-26,T2C1R3,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R3-2026-11-02,T2C1R3,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R3-2026-11-09,T2C1R3,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R3-2026-11-16,T2C1R3,2026-11-16,42,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C1R3-2026-11-23,T2C1R3,2026-11-23,49,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T2C2R1-2026-10-19,T2C2R1,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R1-2026-10-26,T2C2R1,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R1-2026-11-02,T2C2R1,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R1-2026-11-09,T2C2R1,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R1-2026-11-16,T2C2R1,2026-11-16,42,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R1-2026-11-23,T2C2R1,2026-11-23,49,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T2C2R2-2026-10-19,T2C2R2,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R2-2026-10-26,T2C2R2,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R2-2026-11-02,T2C2R2,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R2-2026-11-09,T2C2R2,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R2-2026-11-16,T2C2R2,2026-11-16,42,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R2-2026-11-23,T2C2R2,2026-11-23,49,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T2C2R3-2026-10-19,T2C2R3,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R3-2026-10-26,T2C2R3,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R3-2026-11-02,T2C2R3,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R3-2026-11-09,T2C2R3,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R3-2026-11-16,T2C2R3,2026-11-16,42,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C2R3-2026-11-23,T2C2R3,2026-11-23,49,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T2C3R1-2026-10-19,T2C3R1,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R1-2026-10-26,T2C3R1,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R1-2026-11-02,T2C3R1,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R1-2026-11-09,T2C3R1,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R1-2026-11-16,T2C3R1,2026-11-16,42,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R1-2026-11-23,T2C3R1,2026-11-23,49,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T2C3R2-2026-10-19,T2C3R2,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R2-2026-10-26,T2C3R2,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R2-2026-11-02,T2C3R2,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R2-2026-11-09,T2C3R2,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R2-2026-11-16,T2C3R2,2026-11-16,42,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R2-2026-11-23,T2C3R2,2026-11-23,49,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T2C3R3-2026-10-19,T2C3R3,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R3-2026-10-26,T2C3R3,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R3-2026-11-02,T2C3R3,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R3-2026-11-09,T2C3R3,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R3-2026-11-16,T2C3R3,2026-11-16,42,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T2C3R3-2026-11-23,T2C3R3,2026-11-23,49,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T3C1R1-2026-10-19,T3C1R1,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R1-2026-10-26,T3C1R1,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R1-2026-11-02,T3C1R1,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R1-2026-11-09,T3C1R1,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R1-2026-11-16,T3C1R1,2026-11-16,42,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R1-2026-11-23,T3C1R1,2026-11-23,49,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T3C1R2-2026-10-19,T3C1R2,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R2-2026-10-26,T3C1R2,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R2-2026-11-02,T3C1R2,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R2-2026-11-09,T3C1R2,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R2-2026-11-16,T3C1R2,2026-11-16,42,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R2-2026-11-23,T3C1R2,2026-11-23,49,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T3C1R3-2026-10-19,T3C1R3,2026-10-19,14,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R3-2026-10-26,T3C1R3,2026-10-26,21,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R3-2026-11-02,T3C1R3,2026-11-02,28,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R3-2026-11-09,T3C1R3,2026-11-09,35,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R3-2026-11-16,T3C1R3,2026-11-16,42,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C1R3-2026-11-23,T3C1R3,2026-11-23,49,50,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T3C2R1-2026-10-19,T3C2R1,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R1-2026-10-26,T3C2R1,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R1-2026-11-02,T3C2R1,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R1-2026-11-09,T3C2R1,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R1-2026-11-16,T3C2R1,2026-11-16,42,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R1-2026-11-23,T3C2R1,2026-11-23,49,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T3C2R2-2026-10-19,T3C2R2,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R2-2026-10-26,T3C2R2,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R2-2026-11-02,T3C2R2,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R2-2026-11-09,T3C2R2,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R2-2026-11-16,T3C2R2,2026-11-16,42,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R2-2026-11-23,T3C2R2,2026-11-23,49,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T3C2R3-2026-10-19,T3C2R3,2026-10-19,14,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R3-2026-10-26,T3C2R3,2026-10-26,21,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R3-2026-11-02,T3C2R3,2026-11-02,28,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R3-2026-11-09,T3C2R3,2026-11-09,35,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R3-2026-11-16,T3C2R3,2026-11-16,42,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C2R3-2026-11-23,T3C2R3,2026-11-23,49,100,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T3C3R1-2026-10-19,T3C3R1,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R1-2026-10-26,T3C3R1,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R1-2026-11-02,T3C3R1,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R1-2026-11-09,T3C3R1,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R1-2026-11-16,T3C3R1,2026-11-16,42,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R1-2026-11-23,T3C3R1,2026-11-23,49,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T3C3R2-2026-10-19,T3C3R2,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R2-2026-10-26,T3C3R2,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R2-2026-11-02,T3C3R2,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R2-2026-11-09,T3C3R2,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R2-2026-11-16,T3C3R2,2026-11-16,42,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R2-2026-11-23,T3C3R2,2026-11-23,49,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.
+T3C3R3-2026-10-19,T3C3R3,2026-10-19,14,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R3-2026-10-26,T3C3R3,2026-10-26,21,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R3-2026-11-02,T3C3R3,2026-11-02,28,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R3-2026-11-09,T3C3R3,2026-11-09,35,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R3-2026-11-16,T3C3R3,2026-11-16,42,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada.
+T3C3R3-2026-11-23,T3C3R3,2026-11-23,49,150,NA,NA,programada,Calendario teórico hasta la cosecha confirmada. Última aplicación: requiere confirmación específica.

@@ -1,0 +1,42 @@
+name: Procesar datos experimentales
+
+on:
+  workflow_dispatch:
+    inputs:
+      version_excel:
+        description: 'Versión del Excel de evaluaciones (data/input/bases_de_datos_NN.xlsx)'
+        required: true
+        type: choice
+        default: '01'
+        options:
+          - '01'
+          - '02'
+          - '03'
+
+permissions:
+  contents: read
+
+jobs:
+  procesar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Procesar el Excel seleccionado
+        env:
+          VERSION_EXCEL: ${{ inputs.version_excel }}
+        run: python run_pipeline.py --version "$VERSION_EXCEL" --destino work/procesamiento
+      - name: Publicar productos
+        uses: actions/upload-artifact@v4
+        with:
+          name: datos-experimentales-v${{ inputs.version_excel }}
+          if-no-files-found: error
+          path: |
+            work/procesamiento/data/processed/
+            work/procesamiento/outputs/tables/
+            work/procesamiento/outputs/figures/
+            work/procesamiento/outputs/reports/

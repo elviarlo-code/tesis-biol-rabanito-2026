@@ -7,3 +7,5 @@ data/raw/*
 data/interim/*
 !data/interim/.gitkeep
 work/
+data/input/*
+!data/input/bases_de_datos_[0-9][0-9].xlsx

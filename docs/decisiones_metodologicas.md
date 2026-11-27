@@ -1,6 +1,6 @@
 # Decisiones metodológicas de la Fase 01
 
-Se cotejaron el proyecto de investigación, el informe de tesis y las tres pestañas del Excel. Los originales se conservaron en `data/raw/`. Los CSV de residuos y elaboración se transcribieron de la metodología y sus tablas. Los 42 valores de composición coinciden con los certificados del INIA emitidos el 22 de octubre de 2026 (páginas 54 a 56 del informe, en el orden plátano, piña y papaya).
+Se cotejaron el proyecto de investigación, el informe de tesis y las tres pestañas del Excel. Los originales se conservaron en `data/raw/`. La versión `data/input/bases_de_datos_01.xlsx` conserva todas las celdas, las fórmulas y la caché del original, con los metadatos de autor, ruta local e impresora retirados. Los CSV de residuos y elaboración se transcribieron de la metodología y sus tablas. Los 42 valores de composición coinciden con los certificados del INIA emitidos el 22 de octubre de 2026 (páginas 54 a 56 del informe, en el orden plátano, piña y papaya).
 
 ## Revisión del Excel suministrado
 
@@ -13,13 +13,19 @@ Se cotejaron el proyecto de investigación, el informe de tesis y las tres pesta
 | Otros cruces | P36 y P45 también tienen medidas positivas de crecimiento y «No germino» en cosecha. P3 figura con código testigo `T0C0R1` y etiqueta «PIÑA» en las filas 21–22 de crecimiento. |
 | Peso fresco | Las 84 filas de cosecha carecen de peso fresco de bulbo. Se conserva `NA` en gramos. |
 | Testigo | Se registró una unidad testigo con tres plantas. |
-| Cronología | Las 336 filas de E03–E06 son posteriores a la cosecha informada. La cantidad incluye filas fechadas con mediciones vacías. |
+| Cronología | La fecha provisional del 24 de octubre originó 336 avisos para E03–E06, incluidas filas sin mediciones, y un aviso de fecha pendiente. La cosecha confirmada del 24 de noviembre resuelve esos 337 avisos. |
 
 En crecimiento hay 504 claves únicas, 265 filas con medición de altura y hojas, y 239 filas sin ambos valores. En cosecha hay 78 filas con las tres medidas dimensionales. Se conservaron milímetros para altura y diámetros. Los ceros registrados se contabilizan como valores presentes para el resumen de disponibilidad y requieren interpretación cuando existen cruces contradictorios.
 
-## Confirmaciones del investigador
+## Información confirmada en la Fase 01.1
 
-1. Fecha efectiva de cosecha, orden de E01 y primera aplicación, y aplicaciones realizadas con evidencia por unidad.
+El investigador confirmó la siembra del 5 de octubre de 2026, la primera aplicación el 19 de octubre y la frecuencia semanal cada lunes. Confirmó la cosecha para el 24 de noviembre de 2026, a los 50 DDS. La altura de planta y el diámetro del bulbo están expresados en milímetros. Se elaboró un lote por tipo de fruta.
+
+El calendario teórico abarca los seis lunes hasta la cosecha. La confirmación de la fecha de inicio se registra a nivel del experimento. La confirmación de aplicaciones individuales requiere evidencia por unidad y fecha, con revisión específica para el 23 de noviembre.
+
+## Confirmaciones pendientes
+
+1. Orden de E01 respecto de la primera aplicación, aplicaciones efectivamente realizadas por unidad y confirmación específica del 23 de noviembre.
 2. Correspondencia entre macetas, unidades, repeticiones y plantas. Confirmar la unidad independiente y revisar la comparación con el testigo.
 3. Resolver P3, P27, P36, P45 y P75, y aclarar el significado de los ceros de P9 y las razones de los faltantes. Registrar cambios autorizados en `correcciones.csv`.
 4. Recuperar los pesos frescos del bulbo, si se midieron, con sus unidades y procedencia.

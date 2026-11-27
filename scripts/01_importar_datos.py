@@ -2,6 +2,7 @@
 
 import json
 import re
+from io import BytesIO
 
 from openpyxl import load_workbook
 
@@ -112,14 +113,14 @@ def importar_catalogo(hoja, archivo, incidencias):
     return catalogo
 
 
-def aplicar_correcciones(ruta, fichas):
+def aplicar_correcciones(ruta, archivo, fichas):
     if not ruta.is_file():
         return []
     indice = {
         (fila["archivo_origen"], fila["hoja_origen"], str(fila["fila_origen"])): (clase, fila)
         for clase, filas in fichas.items() for fila in filas
     }
-    registro = leer_csv(ruta, CORRECCION)
+    registro = [r for r in leer_csv(ruta, CORRECCION) if r["archivo"] == archivo]
     aplicadas = set()
     for cambio in registro:
         clave = tuple(cambio[x] for x in ("archivo", "hoja", "fila"))
@@ -204,14 +205,12 @@ def normalizar_fila(fila, clase, config, incidencias):
         fila["motivo"] = fila.get("observaciones") if sin_germinar else None
 
 
-def importar(config, raw, destino, incidencias):
+def importar(config, archivo, contenido, raw, destino, incidencias):
     fichas = {"crecimiento": [], "cosecha": []}
     catalogo, auditoria, formulas, correcciones = [], [], [], []
-    archivo = config["archivo_excel"]
-    ruta = raw / archivo
-    if ruta.is_file():
-        libro = load_workbook(ruta)
-        cache = load_workbook(ruta, data_only=True)
+    if contenido is not None:
+        libro = load_workbook(BytesIO(contenido))
+        cache = load_workbook(BytesIO(contenido), data_only=True)
         try:
             hojas = config["hojas"]
             if faltan := set(hojas.values()) - set(libro.sheetnames):
@@ -228,15 +227,14 @@ def importar(config, raw, destino, incidencias):
                 fichas[clase] = registros
                 auditoria.extend(originales)
                 formulas.extend(expresiones)
-            correcciones = aplicar_correcciones(raw / "correcciones.csv", fichas)
+            correcciones = aplicar_correcciones(raw / "correcciones.csv", archivo, fichas)
         finally:
             libro.close()
             cache.close()
     else:
         incidencias.agregar("ARCHIVO_AUSENTE", "alta", f"No se encontró {archivo}.",
-                           "Colocar el archivo original en data/raw.", {"archivo_origen": archivo})
-        if (raw / "correcciones.csv").is_file():
-            aplicar_correcciones(raw / "correcciones.csv", fichas)
+                           "Incorporar el Excel de evaluaciones revisado en data/input.", {"archivo_origen": archivo})
+        aplicar_correcciones(raw / "correcciones.csv", archivo, fichas)
 
     claves_corregidas = {
         (r["hoja"], int(r["fila"]), r["campo"]) for r in correcciones

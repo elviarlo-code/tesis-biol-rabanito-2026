@@ -42,7 +42,7 @@ def diseno(config):
     return unidades
 
 
-def validar_catalogo(catalogo, config, incidencias):
+def validar_catalogo(catalogo, config, archivo_excel, incidencias):
     vistos = set()
     for fila in catalogo:
         codigo, clase, valor = (fila[x] for x in ("codigo", "clase", "valor"))
@@ -65,7 +65,7 @@ def validar_catalogo(catalogo, config, incidencias):
     }
     for clase, codigo in sorted(esperados - vistos):
         incidencias.agregar("CATALOGO_INCOMPLETO", "alta", f"Falta {codigo} ({clase}) en el catálogo.", ACCION,
-                            {"archivo_origen": config["archivo_excel"], "hoja_origen": config["hojas"]["catalogo"]})
+                            {"archivo_origen": archivo_excel, "hoja_origen": config["hojas"]["catalogo"]})
 
 
 def validar_filas(filas, clase, config, unidades, incidencias):
@@ -90,7 +90,7 @@ def validar_filas(filas, clase, config, unidades, incidencias):
             validar_crecimiento(fila, config, incidencias)
             clave = (planta, fila["fecha"])
         else:
-            validar_cosecha(fila, incidencias)
+            validar_cosecha(fila, config, incidencias)
             clave = (planta,)
         if all(clave):
             agrupadas[clave].append((fila, esperado is not None and planta_en_rango))
@@ -110,9 +110,6 @@ def validar_crecimiento(fila, config, incidencias):
     if not fila["evaluacion"]:
         incidencias.agregar("FECHA_FUERA_CALENDARIO", "alta", f"{planta}: fecha ausente o fuera del calendario ({fecha}).",
                            ACCION, fila)
-    if fecha and fecha > config["fecha_cosecha_informada"]:
-        incidencias.agregar("POSTERIOR_COSECHA_INFORMADA", "media", f"{planta}: evaluación del {fecha}.",
-                           "Validar la fecha informada de cosecha sin sustituirla automáticamente.", fila)
     if fecha and config["fecha_cosecha_confirmada"] and fecha > config["fecha_cosecha_confirmada"]:
         incidencias.agregar("POSTERIOR_COSECHA_CONFIRMADA", "alta", f"{planta}: evaluación del {fecha}.", ACCION, fila)
     if fila["altura_mm"] == 0 and (fila["numero_hojas"] or 0) > 0:
@@ -122,14 +119,19 @@ def validar_crecimiento(fila, config, incidencias):
         incidencias.agregar("MEDICION_FALTANTE", "media", f"{planta}: faltan {', '.join(faltan)}.", ACCION, fila)
 
 
-def validar_cosecha(fila, incidencias):
+def validar_cosecha(fila, config, incidencias):
+    fecha = fila["fecha_cosecha"]
+    if fecha and fecha != config["fecha_cosecha_confirmada"]:
+        incidencias.agregar("FECHA_COSECHA_DIFIERE_CONFIRMADA", "alta",
+                           f"{fila['id_planta']}: la fecha en ficha ({fecha}) difiere de la fecha global confirmada.",
+                           "Confirmar si la planta fue cosechada en una fecha distinta.", fila)
     faltan = [c for c in MEDIDAS_COSECHA if fila[c] is None]
     if faltan:
         incidencias.agregar("MEDICION_FALTANTE", "media", f"{fila['id_planta']}: faltan {', '.join(faltan)}.",
                            "Recuperar los datos disponibles y registrar el motivo de la ausencia.", fila)
 
 
-def validar_cruces(fichas, incidencias):
+def validar_cruces(fichas, incidencias, fecha_cosecha_confirmada):
     por_planta = defaultdict(list)
     for clase, filas in fichas.items():
         for fila in filas:
@@ -153,7 +155,7 @@ def validar_cruces(fichas, incidencias):
                     "Confirmar si los ceros representan mediciones o un código de ausencia.", fila,
                 )
             fecha_cosecha = fila["fecha_cosecha"]
-            if fecha_cosecha:
+            if fecha_cosecha and fecha_cosecha != fecha_cosecha_confirmada:
                 for medicion in crecimientos:
                     if medicion["fecha"] and medicion["fecha"] > fecha_cosecha:
                         incidencias.agregar(
@@ -187,7 +189,7 @@ def validar_cruces(fichas, incidencias):
     return plantas
 
 
-def revisar_bloques(filas, config, incidencias):
+def revisar_bloques(filas, config, archivo_excel, incidencias):
     por_planta = defaultdict(list)
     por_tratamiento = defaultdict(list)
     for fila in filas:
@@ -232,25 +234,29 @@ def revisar_bloques(filas, config, incidencias):
                 f"Filas {inicio}–{fin}: {len(ventana)} filas de datos y {con_medicion} con mediciones. "
                 "Sin coincidencia de mediciones con los otros rangos propuestos.",
                 "Conservar el resultado de la comparación como referencia.",
-                {"archivo_origen": config["archivo_excel"], "hoja_origen": config["hojas"]["crecimiento"], "fila_origen": inicio},
+                {"archivo_origen": archivo_excel, "hoja_origen": config["hojas"]["crecimiento"], "fila_origen": inicio},
             )
 
 
 def generar_aplicaciones(config, unidades, raw):
     inicio = date.fromisoformat(config["primera_aplicacion_biol"])
-    fin = date.fromisoformat(config["horizonte_calendario_teorico"])
+    fin = date.fromisoformat(config["fecha_cosecha_confirmada"])
     if config["frecuencia_aplicacion"] != "semanal" or config["dia_aplicacion"] != "lunes" or inicio.weekday() != 0:
         raise ValueError("El calendario requiere una primera aplicación programada un lunes y frecuencia semanal.")
     if fin < inicio:
-        raise ValueError("El horizonte teórico precede a la primera aplicación programada.")
+        raise ValueError("La cosecha confirmada precede a la primera aplicación.")
     programadas = {}
-    for delta in range(0, (fin - inicio).days + 1, 7):
+    lunes = range(0, (fin - inicio).days + 1, 7)
+    for delta in lunes:
         fecha = (inicio + timedelta(days=delta)).isoformat()
+        observaciones = "Calendario teórico hasta la cosecha confirmada."
+        if delta == lunes[-1]:
+            observaciones += " Última aplicación: requiere confirmación específica."
         for id_ue, unidad in unidades.items():
             if not unidad["es_testigo"]:
                 programadas[(id_ue, fecha)] = {
                     "id_ue": id_ue, "fecha": fecha, "dosis_ml_l": unidad["dosis_ml_l"],
-                    "estado_aplicacion": "programada", "observaciones": "Calendario teórico hasta la última evaluación.",
+                    "estado_aplicacion": "programada", "observaciones": observaciones,
                 }
     ruta = raw / "aplicaciones_confirmadas.csv"
     confirmadas = set()
@@ -349,19 +355,18 @@ def guardar_excel(libro, ruta):
             temporal.unlink(missing_ok=True)
 
 
-def validar(config, raw, destino, reportes, fichas, catalogo, bases, incidencias):
+def validar(config, archivo_excel, raw, destino, reportes, fichas, catalogo, bases, incidencias):
     unidades_teoricas = diseno(config)
-    tiene_excel = (raw / config["archivo_excel"]).is_file()
-    if tiene_excel:
-        validar_catalogo(catalogo, config, incidencias)
+    if archivo_excel is not None:
+        validar_catalogo(catalogo, config, archivo_excel, incidencias)
     crecimiento = validar_filas(fichas["crecimiento"], "crecimiento", config, unidades_teoricas, incidencias)
     cosecha = validar_filas(fichas["cosecha"], "cosecha", config, unidades_teoricas, incidencias)
-    plantas = validar_cruces(fichas, incidencias)
+    plantas = validar_cruces(fichas, incidencias, config["fecha_cosecha_confirmada"])
     por_ue = Counter(p["id_ue"] for p in plantas)
     fuentes = {r["id_ue"]: r for filas in fichas.values() for r in filas if r["id_ue"]}
     unidades = []
-    if tiene_excel:
-        revisar_bloques(fichas["crecimiento"], config, incidencias)
+    if archivo_excel is not None:
+        revisar_bloques(fichas["crecimiento"], config, archivo_excel, incidencias)
         for id_ue, unidad in unidades_teoricas.items():
             cantidad = por_ue[id_ue]
             fuente = fuentes.get(id_ue)
@@ -378,22 +383,18 @@ def validar(config, raw, destino, reportes, fichas, catalogo, bases, incidencias
                     f"{tratamiento}: {n} unidad(es) registrada(s).",
                     "Confirmar el número de unidades independientes y revisar la comparación con el testigo.",
                     next((fuente for id_ue, fuente in fuentes.items() if id_ue.startswith(tratamiento)),
-                         {"archivo_origen": config["archivo_excel"]}),
+                         {"archivo_origen": archivo_excel}),
                 )
         esperadas = {f"P{i}" for i in range(1, config["plantas_esperadas"] + 1)}
         for planta in sorted(esperadas - {p["id_planta"] for p in plantas}, key=lambda p: int(p[1:])):
             incidencias.agregar("PLANTA_AUSENTE", "alta", f"{planta}: ausente de ambas fichas.", ACCION,
-                               {"archivo_origen": config["archivo_excel"]})
+                               {"archivo_origen": archivo_excel})
         presentes = {(r["id_planta"], r["fecha"]) for r in crecimiento}
         for planta, fecha in product((p["id_planta"] for p in plantas), config["evaluaciones"]):
             if (planta, fecha) not in presentes:
                 incidencias.agregar("COMBINACION_SIN_FILA_PUBLICABLE", "media",
                                    f"{planta} {fecha}: combinación sin fila publicable.", ACCION,
-                                   {"archivo_origen": config["archivo_excel"], "hoja_origen": config["hojas"]["crecimiento"]})
-        if config["fecha_cosecha_confirmada"] is None and any(not fila["fecha_cosecha"] for fila in cosecha):
-            incidencias.agregar("FECHA_COSECHA_NO_CONFIRMADA", "alta", "Hay registros de cosecha sin fecha validada.",
-                               "Verificar la fecha real por ficha o registrar la fecha global confirmada.",
-                               {"archivo_origen": config["archivo_excel"], "hoja_origen": config["hojas"]["cosecha"]})
+                                   {"archivo_origen": archivo_excel, "hoja_origen": config["hojas"]["crecimiento"]})
 
     filas_en_revision = {(r["hoja"], r["fila"]) for r in incidencias.filas if r["gravedad"] == "alta"}
     for fila in crecimiento:
