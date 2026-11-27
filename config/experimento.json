@@ -1,0 +1,28 @@
+{
+  "archivo_excel": "bases de datos_01.xlsx",
+  "hojas": {"catalogo": "datos", "crecimiento": "inst_002", "cosecha": "inst _003"},
+  "fecha_siembra": "2026-10-05",
+  "primera_aplicacion_biol": "2026-10-19",
+  "frecuencia_aplicacion": "semanal",
+  "dia_aplicacion": "lunes",
+  "fecha_cosecha_informada": "2026-10-24",
+  "estado_fecha_cosecha": "pendiente de validación",
+  "fecha_cosecha_confirmada": null,
+  "horizonte_calendario_teorico": "2026-11-13",
+  "estado_orden_e01_y_primera_aplicacion": "pendiente de confirmación",
+  "tipos_biol": {"T0": "testigo", "T1": "piña", "T2": "plátano", "T3": "papaya"},
+  "dosis_ml_l": {"C0": 0, "C1": 50, "C2": 100, "C3": 150},
+  "repeticiones_factorial": 3,
+  "repeticiones_testigo": 1,
+  "plantas_por_ue": 3,
+  "plantas_esperadas": 84,
+  "evaluaciones": {
+    "2026-10-19": "E01",
+    "2026-10-24": "E02",
+    "2026-10-29": "E03",
+    "2026-11-03": "E04",
+    "2026-11-08": "E05",
+    "2026-11-13": "E06"
+  },
+  "rangos_preliminares_crecimiento": [[402, 455], [456, 509], [566, 619]]
+}

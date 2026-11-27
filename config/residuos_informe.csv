@@ -1,0 +1,4 @@
+id_residuo,tipo_fruta,fecha_caracterizacion,peso_kg,estado_madurez,color,estado_fisico,materia_extraña,procedencia,observaciones
+RES-T1,piña,2026-08-31,6,Madura,Marrón,Húmedo,ausente,Mercado Modelo de Lambayeque,Informe de tesis. Metodología y tabla de caracterización física.
+RES-T2,plátano,2026-08-31,6,"Verde, pintón o maduro",Amarillo,Húmedo,ausente,Mercado Modelo de Lambayeque,Informe de tesis. La clasificación se transcribe tal como se informa.
+RES-T3,papaya,2026-08-31,6,Madura,Anaranjado,Húmedo,ausente,Mercado Modelo de Lambayeque,Informe de tesis. Metodología y tabla de caracterización física.

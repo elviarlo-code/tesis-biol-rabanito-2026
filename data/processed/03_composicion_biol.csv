@@ -1,0 +1,4 @@
+id_lote,tipo_biol,fecha_emision,pagina_certificado,ph,ce_reportada,unidad_ce_reportada,materia_organica_pct,n_pct,p2o5_pct,k2o_pct,cao_pct,mgo_pct,materia_seca_pct,humedad_pct,cenizas_pct,carbono_pct,relacion_c_n,porosidad_pct
+BIO-T1,piña,2026-10-22,55,5.80,14.90,milimhos/cm,29.44,1.47,1.12,0.34,4.82,1.80,2.52,97.48,12.56,17.08,11.62,45.59
+BIO-T2,plátano,2026-10-22,54,5.60,12.80,milimhos/cm,32.07,1.60,1.26,0.37,4.85,1.86,2.28,97.72,12.66,18.60,11.63,46.72
+BIO-T3,papaya,2026-10-22,56,5.40,14.55,milimhos/cm,30.32,1.52,1.19,0.23,4.34,1.77,2.96,97.04,11.08,17.58,11.57,44.78

@@ -1,0 +1,4 @@
+id_lote,id_residuo,tipo_biol,peso_residuo_kg,capacidad_biodigestor_l,volumen_trabajo_reportado_l,agua_l,microorganismos_activados_l,estiercol_kg,melaza_kg,leche_l,chicha_jora_l,alfalfa_kg,ceniza_kg,levadura_g,duracion_fermentacion_dias,volumen_biol_obtenido_l,observaciones
+BIO-T1,RES-T1,piña,6,200,80,70,10,12,2,1,1,1,1,60,35,40,Informe de tesis. Volumen de trabajo reportado.
+BIO-T2,RES-T2,plátano,6,200,80,70,10,12,2,1,1,1,1,60,35,40,Informe de tesis. Volumen de trabajo reportado.
+BIO-T3,RES-T3,papaya,6,200,80,70,10,12,2,1,1,1,1,60,35,40,Informe de tesis. Volumen de trabajo reportado.
