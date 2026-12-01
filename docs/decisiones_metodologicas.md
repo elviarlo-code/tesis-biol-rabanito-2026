@@ -42,10 +42,14 @@ Los factores de biol y concentración y la repetición por planta coinciden en l
 | T7 | Papaya 50 ml/L | Piña 150 ml/L |
 | T8 | Papaya 100 ml/L | Plátano 150 ml/L |
 
+## Unidad experimental confirmada
+
+El investigador confirmó la asignación del tratamiento por maceta. Las tres repeticiones de cada combinación factorial corresponden a tres macetas distintas con tres rabanitos por maceta. Por tanto, las macetas son las unidades experimentales y las plantas dentro de cada maceta son submuestras. El Excel ya registra las repeticiones con R1, R2 y R3 dentro de cada combinación factorial.
+
 ## Confirmaciones pendientes
 
 1. Orden de E01 respecto de la primera aplicación, aplicaciones efectivamente realizadas por unidad y confirmación específica del 23 de noviembre.
-2. Correspondencia entre macetas, unidades, repeticiones y plantas. Confirmar la unidad independiente y revisar la comparación con el testigo.
+2. Definir cómo se comparará el testigo, para el que se registró una unidad.
 3. Confirmar los seis códigos de tratamiento discrepantes y la etiqueta de P3. Registrar los cambios autorizados en `correcciones.csv`.
 4. Definir el tratamiento analítico de los ceros de las plantas que no germinaron al estimar rendimiento y tamaño de bulbo.
 5. Solicitar al laboratorio la denominación e interpretación de «Cec», la base seca o húmeda de los nutrientes, la densidad y el método analítico. Los certificados consignan «Cec (milimhos/cm)» y rotulan C/N con «(%)». Se conservaron los valores numéricos tal como aparecen y queda pendiente aclarar esa rotulación. La caracterización mantiene nutrientes como porcentajes.

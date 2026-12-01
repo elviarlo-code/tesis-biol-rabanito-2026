@@ -17,6 +17,7 @@
   "dosis_ml_l": {"C0": 0, "C1": 50, "C2": 100, "C3": 150},
   "repeticiones_factorial": 3,
   "repeticiones_testigo": 1,
+  "unidad_experimental_confirmada": "maceta",
   "plantas_por_ue": 3,
   "plantas_esperadas": 84,
   "evaluaciones": {

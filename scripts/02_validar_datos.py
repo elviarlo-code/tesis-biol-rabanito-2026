@@ -458,6 +458,9 @@ def validar(config, archivo_excel, raw, destino, reportes, fichas, catalogo, bas
     unidades = []
     if archivo_excel is not None:
         revisar_bloques(fichas["crecimiento"], config, archivo_excel, incidencias)
+        unidad_confirmada = config.get("unidad_experimental_confirmada")
+        observacion_unidad = (f"Cada repetición corresponde a una {unidad_confirmada}."
+                              if unidad_confirmada else "Correspondencia física por confirmar.")
         for id_ue, unidad in unidades_teoricas.items():
             cantidad = por_ue[id_ue]
             fuente = fuentes.get(id_ue)
@@ -465,7 +468,7 @@ def validar(config, archivo_excel, raw, destino, reportes, fichas, catalogo, bas
                 incidencias.agregar("PLANTAS_POR_UNIDAD", "alta", f"{id_ue}: {cantidad} plantas asignadas.", ACCION, fuente)
             if fuente:
                 codigos = codigos_por_ue[id_ue]
-                observaciones = "Correspondencia física por confirmar."
+                observaciones = observacion_unidad
                 if codigos & codigos_pendientes:
                     observaciones += " Código de tratamiento en revisión."
                 unidades.append({
@@ -476,10 +479,12 @@ def validar(config, archivo_excel, raw, destino, reportes, fichas, catalogo, bas
         for tratamiento in dict.fromkeys(u["tratamiento"] for u in unidades_teoricas.values()):
             n = conteo[tratamiento]
             if n != config["repeticiones_factorial"]:
+                es_testigo = tratamiento == "T0C0"
+                accion = ("Considerar la replicación del testigo al planificar las comparaciones."
+                          if es_testigo else "Revisar la cantidad de repeticiones de esta combinación.")
                 incidencias.agregar(
-                    "REPETICIONES_DESIGUALES", "media" if tratamiento == "T0C0" else "alta",
-                    f"{tratamiento}: {n} unidad(es) registrada(s).",
-                    "Confirmar el número de unidades independientes y revisar la comparación con el testigo.",
+                    "REPETICIONES_DESIGUALES", "media" if es_testigo else "alta",
+                    f"{tratamiento}: {n} unidad(es) registrada(s).", accion,
                     next((fuente for id_ue, fuente in fuentes.items() if id_ue.startswith(tratamiento)),
                          {"archivo_origen": archivo_excel}),
                 )

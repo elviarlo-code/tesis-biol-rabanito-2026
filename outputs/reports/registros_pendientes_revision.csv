@@ -7,4 +7,4 @@ INC-0005,CATALOGO_TRATAMIENTO_DIFIERE_FICHAS,alta,bases_de_datos_03.xlsx,datos,6
 INC-0006,CATALOGO_TRATAMIENTO_DIFIERE_FICHAS,alta,bases_de_datos_03.xlsx,datos,8,"T6: catálogo plc3, fichas PAC2.",Confirmar la codificación con la asignación experimental original.
 INC-0007,CATALOGO_TRATAMIENTO_DIFIERE_FICHAS,alta,bases_de_datos_03.xlsx,datos,9,"T7: catálogo pac1, fichas PIC3.",Confirmar la codificación con la asignación experimental original.
 INC-0008,CATALOGO_TRATAMIENTO_DIFIERE_FICHAS,alta,bases_de_datos_03.xlsx,datos,10,"T8: catálogo pac2, fichas PLC3.",Confirmar la codificación con la asignación experimental original.
-INC-0009,REPETICIONES_DESIGUALES,media,bases_de_datos_03.xlsx,inst_001,4,T0C0: 1 unidad(es) registrada(s).,Confirmar el número de unidades independientes y revisar la comparación con el testigo.
+INC-0009,REPETICIONES_DESIGUALES,media,bases_de_datos_03.xlsx,inst_001,4,T0C0: 1 unidad(es) registrada(s).,Considerar la replicación del testigo al planificar las comparaciones.

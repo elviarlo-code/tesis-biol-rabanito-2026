@@ -8,7 +8,9 @@ El diseño declarado es completamente al azar, con arreglo factorial 3 × 3 y un
 | Concentración | C1 50 ml/L, C2 100 ml/L, C3 150 ml/L |
 | Testigo | T0C0, sin aplicación de biol |
 
-Las fichas identifican 27 unidades factoriales con tres repeticiones por combinación y una unidad testigo `T0C0R1`. Cada unidad contiene tres plantas registradas. Los identificadores de la versión 03 derivan del biol, la concentración y la repetición en las fichas. Seis códigos del catálogo requieren confirmación con el registro original de asignación. [Bitácora de decisiones](decisiones_metodologicas.md#revisión-de-la-versión-03) La correspondencia física entre macetas, unidades, repeticiones y plantas queda pendiente de confirmación. La unidad experimental debe corresponder a la entidad a la que se asignó independientemente el tratamiento. Las plantas de una misma maceta se consideran submuestras en el diseño provisional.
+El investigador confirmó que el tratamiento se asignó por maceta. Cada combinación factorial tiene tres macetas distintas, una por repetición, y cada maceta contiene tres plantas. La maceta es la unidad experimental y sus plantas son submuestras. Las fichas identifican 27 macetas factoriales y una unidad testigo `T0C0R1`.
+
+Los identificadores de la versión 03 derivan del biol, la concentración y la repetición de las fichas. Seis códigos del catálogo requieren confirmación con el registro original de asignación. [Bitácora de decisiones](decisiones_metodologicas.md#revisión-de-la-versión-03)
 
 La caracterización química corresponde a un solo lote por fruta. Las tres muestras permiten describir los lotes ensayados. El efecto de fruta y la variabilidad entre lotes de la misma fruta no pueden estimarse por separado.
 

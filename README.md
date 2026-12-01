@@ -49,4 +49,4 @@ Copiar la plantilla [correcciones.csv](data/templates/correcciones.csv) a `data/
 
 Para confirmar aplicaciones, copiar [aplicaciones_confirmadas.csv](data/templates/aplicaciones_confirmadas.csv) a `data/raw/` y registrar cada unidad y fecha con una referencia breve a la evidencia. El proceso conserva la distinción entre eventos programados y confirmados. Las plantillas de cosecha y residuos sirven para sistematizar información adicional. El importador de campo lee el Excel y el archivo de correcciones.
 
-El ANOVA factorial y las comparaciones de Tukey siguen pendientes de confirmación de la asignación de tratamientos y de la unidad experimental. Consultar el [diseño experimental](docs/diseno_experimental.md) y el [plan estadístico](docs/plan_estadistico.md).
+La maceta es la unidad experimental confirmada. El ANOVA factorial y las comparaciones de Tukey siguen pendientes de resolver las discrepancias en los códigos de tratamiento. Consultar el [diseño experimental](docs/diseno_experimental.md) y el [plan estadístico](docs/plan_estadistico.md).
