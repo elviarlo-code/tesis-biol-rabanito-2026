@@ -87,7 +87,7 @@ def main():
         argumentos.error(str(error))
     if not tiene_excel:
         print(f"Excel ausente. Se generaron los productos disponibles en {destino}.")
-    print(f"Fase 01.1: {opciones.hasta} completada con {len(incidencias)} incidencias u observaciones.")
+    print(f"Versión {version_elegida}: {opciones.hasta} completada con {len(incidencias)} incidencias u observaciones.")
     print(f"Productos en {destino}")
 
 

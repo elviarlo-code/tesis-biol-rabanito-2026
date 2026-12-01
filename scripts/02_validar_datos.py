@@ -14,8 +14,8 @@ from openpyxl.styles import Font
 from openpyxl.utils import get_column_letter
 
 from scripts.comun import (
-    APLICACION, ESQUEMAS, INCIDENCIA, MEDIDAS_COSECHA, MEDIDAS_CRECIMIENTO,
-    dds, escribir_csv, fecha_iso, leer_csv, normalizar,
+    APLICACION, ESQUEMAS, FUENTE, INCIDENCIA, MEDIDAS_COSECHA, MEDIDAS_CRECIMIENTO,
+    dds, escribir_csv, fecha_iso, leer_csv, normalizar, texto,
 )
 
 DUPLICADOS = {"CLAVE_DUPLICADA", "SERIE_COINCIDENTE", "BLOQUE_COINCIDENTE"}
@@ -44,6 +44,14 @@ def diseno(config):
 
 def validar_catalogo(catalogo, config, archivo_excel, incidencias):
     vistos = set()
+    codigos_biol = config["codigos_biol_excel"]
+    dosis = config["dosis_ml_l"]
+    combinaciones = {f"T{i}" for i in range(1 + (len(codigos_biol) - 1) * (len(dosis) - 1))}
+    combinaciones_validas = {
+        f"{biol}{concentracion}"
+        for biol, concentracion in product(codigos_biol, dosis)
+        if (codigos_biol[biol] == "T0") == (concentracion == "C0")
+    }
     for fila in catalogo:
         codigo, clase, valor = (fila[x] for x in ("codigo", "clase", "valor"))
         clave = (clase, codigo)
@@ -53,19 +61,58 @@ def validar_catalogo(catalogo, config, archivo_excel, incidencias):
         if clase == "tratamiento":
             esperado = config["tipos_biol"].get(codigo)
             coincide = esperado is not None and normalizar(esperado) == normalizar(valor)
+        elif clase == "biol":
+            esperado = config["tipos_biol"].get(codigos_biol.get(codigo))
+            coincide = esperado is not None and normalizar(esperado) == normalizar(valor)
+        elif clase == "combinacion":
+            esperado = "código y combinación del arreglo factorial"
+            coincide = codigo in combinaciones and texto(valor).upper() in combinaciones_validas
         else:
-            esperado = config["dosis_ml_l"].get(codigo)
+            esperado = dosis.get(codigo)
             coincide = esperado is not None and str(esperado) == str(valor)
         if not coincide:
             incidencias.agregar("CATALOGO_INCOMPATIBLE", "alta",
                                f"{codigo}: valor en Excel {valor!s}, esperado {esperado!s}.", ACCION, fila)
-    esperados = {
-        *(("tratamiento", t) for t in config["tipos_biol"] if t != "T0"),
-        *(("concentracion", c) for c in config["dosis_ml_l"]),
-    }
+    esperados = {("concentracion", c) for c in dosis}
+    if any(clase in {"biol", "combinacion"} for clase, _ in vistos):
+        esperados.update(("biol", b) for b in codigos_biol)
+        esperados.update(("combinacion", t) for t in combinaciones)
+    else:
+        esperados.update(("tratamiento", t) for t in config["tipos_biol"] if t != "T0")
     for clase, codigo in sorted(esperados - vistos):
         incidencias.agregar("CATALOGO_INCOMPLETO", "alta", f"Falta {codigo} ({clase}) en el catálogo.", ACCION,
                             {"archivo_origen": archivo_excel, "hoja_origen": config["hojas"]["catalogo"]})
+
+
+def contrastar_tratamientos(fichas, catalogo, incidencias):
+    referencias = {r["codigo"]: r for r in catalogo if r["clase"] == "combinacion"}
+    if not referencias:
+        return set()
+    observadas = defaultdict(set)
+    fuentes = {}
+    for filas in fichas.values():
+        for fila in filas:
+            if fila["id_ue"] is None or "codigo_biol_original" not in fila:
+                continue
+            codigo = texto(fila["tratamiento_original"]).upper()
+            biol = texto(fila["codigo_biol_original"]).upper()
+            observadas[codigo].add(f"{biol}{fila['concentracion_codigo']}")
+            fuentes.setdefault(codigo, fila)
+    pendientes = set()
+    for codigo, combinaciones in sorted(observadas.items()):
+        ref = referencias.get(codigo)
+        descripcion = ", ".join(sorted(combinaciones))
+        if ref is None:
+            incidencias.agregar("TRATAMIENTO_FUERA_CATALOGO", "alta",
+                               f"{codigo or 'Sin código'}: las fichas indican {descripcion}.", ACCION, fuentes[codigo])
+        elif combinaciones != {texto(ref["valor"]).upper()}:
+            incidencias.agregar("CATALOGO_TRATAMIENTO_DIFIERE_FICHAS", "alta",
+                               f"{codigo}: catálogo {ref['valor']}, fichas {descripcion}.",
+                               "Confirmar la codificación con la asignación experimental original.", ref)
+        else:
+            continue
+        pendientes.add(codigo)
+    return pendientes
 
 
 def validar_filas(filas, clase, config, unidades, incidencias):
@@ -90,7 +137,8 @@ def validar_filas(filas, clase, config, unidades, incidencias):
             validar_crecimiento(fila, config, incidencias)
             clave = (planta, fila["fecha"])
         else:
-            validar_cosecha(fila, config, incidencias)
+            if clase == "cosecha":
+                validar_cosecha(fila, config, incidencias)
             clave = (planta,)
         if all(clave):
             agrupadas[clave].append((fila, esperado is not None and planta_en_rango))
@@ -131,7 +179,8 @@ def validar_cosecha(fila, config, incidencias):
                            "Recuperar los datos disponibles y registrar el motivo de la ausencia.", fila)
 
 
-def validar_cruces(fichas, incidencias, fecha_cosecha_confirmada):
+def validar_cruces(fichas, incidencias, fecha_cosecha_confirmada, germinacion=None):
+    germinacion_por_planta = {r["id_planta"]: r for r in germinacion or []}
     por_planta = defaultdict(list)
     for clase, filas in fichas.items():
         for fila in filas:
@@ -145,6 +194,14 @@ def validar_cruces(fichas, incidencias, fecha_cosecha_confirmada):
         base = registros[0][1]
         unidad = next(iter(unidades)) if len(unidades) == 1 else None
         no_germinadas = [fila for fila in cosechas if fila["estado_planta"] == "no_germinada_reportada"]
+        ficha_germinacion = germinacion_por_planta.get(planta)
+        germinada = ficha_germinacion["germinada"] if ficha_germinacion else None
+        fuente_estado = ficha_germinacion or base
+        motivo = "Germinación registrada en la ficha" if germinada is not None else None
+        if germinacion is None and no_germinadas:
+            germinada = False
+            fuente_estado = no_germinadas[0]
+            motivo = fuente_estado["motivo"]
         crecimientos = [fila for clase, fila in registros if clase == "crecimiento"]
         medidas_crecimiento = [fila[c] for fila in crecimientos for c in MEDIDAS_CRECIMIENTO if fila[c] is not None]
         for fila in cosechas:
@@ -168,25 +225,48 @@ def validar_cruces(fichas, incidencias, fecha_cosecha_confirmada):
             for fuente in fuentes.values():
                 incidencias.agregar("ASIGNACION_PLANTA", "alta",
                                    f"{planta}: varias unidades o repeticiones ({', '.join(sorted(unidades))}).", ACCION, fuente)
-        if len(clases) == 1:
+        if germinacion is None and len(clases) == 1:
             incidencias.agregar("PLANTA_EN_UNA_FICHA", "media", f"{planta}: solo figura en {next(iter(clases))}.", ACCION, base)
-        if no_germinadas:
-            for clase, fila in registros:
-                medidas = MEDIDAS_CRECIMIENTO if clase == "crecimiento" else MEDIDAS_COSECHA
-                if any(fila[c] is not None for c in medidas):
-                    es_cero = all(fila[c] == 0 for c in medidas)
-                    incidencias.agregar("NO_GERMINADA_CON_REGISTRO", "media" if es_cero else "alta",
-                                       f"{planta}: ficha indica que no germinó y hay valores "
-                                       f"{'registrados como cero' if es_cero else 'agronómicos'} en {clase}.",
-                                       ACCION, fila)
+        if germinacion is not None and (faltan := fichas.keys() - clases):
+            incidencias.agregar("PLANTA_AUSENTE_EN_FICHA", "media",
+                               f"{planta}: sin registro en {', '.join(sorted(faltan))}.", ACCION, base)
+        if germinada is True and no_germinadas:
+            for fila in no_germinadas:
+                incidencias.agregar("GERMINACION_DIFIERE_COSECHA", "alta",
+                                   f"{planta}: germinó en la ficha de germinación y en cosecha figura que no germinó.",
+                                   ACCION, fila)
+        if germinada is False:
+            validar_medidas_sin_germinacion(registros, planta, ficha_germinacion, incidencias)
+        estado = {True: "germinada_reportada", False: "no_germinada_reportada", None: "sin_estado_explicito"}
+        if ficha_germinacion and germinada is not None:
+            for fila in cosechas:
+                if fila["estado_planta"] == "sin_estado_explicito":
+                    fila.update(estado_planta=estado[germinada], motivo=motivo)
         plantas.append({
-            "id_planta": planta, "id_ue": unidad, "codigo_original": base["codigo_original"],
-            "germinada": False if no_germinadas else None,
-            "estado_planta": "no_germinada_reportada" if no_germinadas else "sin_estado_explicito",
-            "motivo": no_germinadas[0]["motivo"] if no_germinadas else None,
+            "id_planta": planta, "id_ue": unidad, "codigo_original": (ficha_germinacion or base)["codigo_original"],
+            "germinada": germinada, "estado_planta": estado[germinada], "motivo": motivo,
             "observaciones": "Asignación de unidad pendiente" if unidad is None else None,
+            **{campo: fuente_estado.get(campo) for campo in FUENTE.split()},
         })
     return plantas
+
+
+def validar_medidas_sin_germinacion(registros, planta, ficha_germinacion, incidencias):
+    for clase, fila in registros:
+        if clase == "germinacion":
+            continue
+        medidas = MEDIDAS_CRECIMIENTO if clase == "crecimiento" else MEDIDAS_COSECHA
+        valores = [fila[c] for c in medidas]
+        if ficha_germinacion and all(valor == 0 for valor in valores):
+            if clase == "crecimiento":
+                fila.update(estado_registro="no_germinada", motivo="Ceros registrados; germinación negativa en la ficha")
+            continue
+        if any(valor is not None for valor in valores):
+            es_cero = all(valor == 0 for valor in valores)
+            incidencias.agregar("NO_GERMINADA_CON_REGISTRO", "media" if es_cero else "alta",
+                               f"{planta}: ficha indica que no germinó y hay valores "
+                               f"{'registrados como cero' if es_cero else 'agronómicos'} en {clase}.",
+                               ACCION, fila)
 
 
 def revisar_bloques(filas, config, archivo_excel, incidencias):
@@ -216,7 +296,7 @@ def revisar_bloques(filas, config, archivo_excel, incidencias):
     revisar(por_planta, "SERIE_COINCIDENTE", 2)
     revisar(por_tratamiento, "BLOQUE_COINCIDENTE", 3)
 
-    rangos = config["rangos_preliminares_crecimiento"]
+    rangos = config["rangos_preliminares_crecimiento"].get(archivo_excel, [])
     ventanas = {
         (inicio, fin): [r for r in filas if inicio <= r["fila_origen"] <= fin]
         for inicio, fin in rangos
@@ -280,12 +360,13 @@ def generar_aplicaciones(config, unidades, raw):
         yield {**fila, "id_aplicacion": f"{id_ue}-{fecha}", "dds": dds(fecha, config["fecha_siembra"])}
 
 
-def disponibilidad(crecimiento, cosecha, config, unidades):
+def disponibilidad(crecimiento, cosecha, config, unidades, germinacion=None):
     tratamientos = Counter(u["tratamiento"] for u in unidades.values())
     n_plantas = config["plantas_por_ue"]
-    for base, conjunto, medidas in (
-        ("crecimiento", crecimiento, MEDIDAS_CRECIMIENTO), ("cosecha", cosecha, MEDIDAS_COSECHA),
-    ):
+    conjuntos = [("crecimiento", crecimiento, MEDIDAS_CRECIMIENTO), ("cosecha", cosecha, MEDIDAS_COSECHA)]
+    if germinacion is not None:
+        conjuntos.insert(0, ("germinacion", germinacion, ("germinada",)))
+    for base, conjunto, medidas in conjuntos:
         grupos = [(None, None, conjunto, config["plantas_esperadas"] *
                    (len(config["evaluaciones"]) if base == "crecimiento" else 1))]
         evaluaciones = [*config["evaluaciones"].values()] if base == "crecimiento" else [None]
@@ -294,7 +375,7 @@ def disponibilidad(crecimiento, cosecha, config, unidades):
                      and unidades[r["id_ue"]]["tratamiento"] == tratamiento and r.get("evaluacion") == evaluacion]
             grupos.append((tratamiento, evaluacion, datos, tratamientos[tratamiento] * n_plantas))
         for tratamiento, evaluacion, datos, teoricas in grupos:
-            claves_en_calendario = sum(base == "cosecha" or bool(r["evaluacion"]) for r in datos)
+            claves_en_calendario = sum(base != "crecimiento" or bool(r["evaluacion"]) for r in datos)
             for variable in medidas:
                 n = sum(r[variable] is not None for r in datos)
                 yield {
@@ -361,7 +442,17 @@ def validar(config, archivo_excel, raw, destino, reportes, fichas, catalogo, bas
         validar_catalogo(catalogo, config, archivo_excel, incidencias)
     crecimiento = validar_filas(fichas["crecimiento"], "crecimiento", config, unidades_teoricas, incidencias)
     cosecha = validar_filas(fichas["cosecha"], "cosecha", config, unidades_teoricas, incidencias)
-    plantas = validar_cruces(fichas, incidencias, config["fecha_cosecha_confirmada"])
+    germinacion = None
+    if "germinacion" in fichas:
+        germinacion = validar_filas(fichas["germinacion"], "germinacion", config, unidades_teoricas, incidencias)
+    plantas = validar_cruces(fichas, incidencias, config["fecha_cosecha_confirmada"], germinacion)
+    codigos_pendientes = contrastar_tratamientos(fichas, catalogo, incidencias)
+    codigos_por_ue = defaultdict(set)
+    for filas in fichas.values():
+        for fila in filas:
+            codigo = texto(fila.get("tratamiento_original")).upper()
+            if fila["id_ue"] and codigo and "codigo_biol_original" in fila:
+                codigos_por_ue[fila["id_ue"]].add(codigo)
     por_ue = Counter(p["id_ue"] for p in plantas)
     fuentes = {r["id_ue"]: r for filas in fichas.values() for r in filas if r["id_ue"]}
     unidades = []
@@ -373,7 +464,14 @@ def validar(config, archivo_excel, raw, destino, reportes, fichas, catalogo, bas
             if cantidad != config["plantas_por_ue"]:
                 incidencias.agregar("PLANTAS_POR_UNIDAD", "alta", f"{id_ue}: {cantidad} plantas asignadas.", ACCION, fuente)
             if fuente:
-                unidades.append({**unidad, "numero_plantas": cantidad, "observaciones": "Correspondencia física por confirmar."})
+                codigos = codigos_por_ue[id_ue]
+                observaciones = "Correspondencia física por confirmar."
+                if codigos & codigos_pendientes:
+                    observaciones += " Código de tratamiento en revisión."
+                unidades.append({
+                    **unidad, "numero_plantas": cantidad, "observaciones": observaciones,
+                    "tratamiento_excel": ", ".join(sorted(codigos)) or None,
+                })
         conteo = Counter(u["tratamiento"] for u in unidades)
         for tratamiento in dict.fromkeys(u["tratamiento"] for u in unidades_teoricas.values()):
             n = conteo[tratamiento]
@@ -387,7 +485,7 @@ def validar(config, archivo_excel, raw, destino, reportes, fichas, catalogo, bas
                 )
         esperadas = {f"P{i}" for i in range(1, config["plantas_esperadas"] + 1)}
         for planta in sorted(esperadas - {p["id_planta"] for p in plantas}, key=lambda p: int(p[1:])):
-            incidencias.agregar("PLANTA_AUSENTE", "alta", f"{planta}: ausente de ambas fichas.", ACCION,
+            incidencias.agregar("PLANTA_AUSENTE", "alta", f"{planta}: ausente de las fichas.", ACCION,
                                {"archivo_origen": archivo_excel})
         presentes = {(r["id_planta"], r["fecha"]) for r in crecimiento}
         for planta, fecha in product((p["id_planta"] for p in plantas), config["evaluaciones"]):
@@ -410,5 +508,5 @@ def validar(config, archivo_excel, raw, destino, reportes, fichas, catalogo, bas
     })
     for nombre, filas in bases.items():
         escribir_csv(destino / f"{nombre}.csv", ESQUEMAS[nombre], filas)
-    escribir_reportes(reportes, incidencias, list(disponibilidad(crecimiento, cosecha, config, unidades_teoricas)))
+    escribir_reportes(reportes, incidencias, list(disponibilidad(crecimiento, cosecha, config, unidades_teoricas, germinacion)))
     return bases

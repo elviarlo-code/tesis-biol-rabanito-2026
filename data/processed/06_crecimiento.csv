@@ -1,505 +1,505 @@
 id_planta,id_ue,fecha,evaluacion,dds,altura_mm,numero_hojas,estado_registro,motivo,archivo_origen,hoja_origen,fila_origen
-P1,T0C0R1,2026-10-19,E01,14,15,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,5
-P1,T0C0R1,2026-10-24,E02,19,15.8,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,6
-P1,T0C0R1,2026-10-29,E03,24,17.79,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,7
-P1,T0C0R1,2026-11-03,E04,29,19.21,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,8
-P1,T0C0R1,2026-11-08,E05,34,20.6,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,9
-P1,T0C0R1,2026-11-13,E06,39,21.8,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,10
-P2,T0C0R1,2026-10-19,E01,14,14.14,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,11
-P2,T0C0R1,2026-10-24,E02,19,20,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,12
-P2,T0C0R1,2026-10-29,E03,24,22.8,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,13
-P2,T0C0R1,2026-11-03,E04,29,23.8,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,14
-P2,T0C0R1,2026-11-08,E05,34,24.8,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,15
-P2,T0C0R1,2026-11-13,E06,39,25.6,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,16
-P3,T0C0R1,2026-10-19,E01,14,22.2,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,17
-P3,T0C0R1,2026-10-24,E02,19,24,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,18
-P3,T0C0R1,2026-10-29,E03,24,25.53,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,19
-P3,T0C0R1,2026-11-03,E04,29,26.53,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,20
-P3,T0C0R1,2026-11-08,E05,34,27,6,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,21
-P3,T0C0R1,2026-11-13,E06,39,28,7,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,22
-P4,T1C1R1,2026-10-19,E01,14,25.17,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,23
-P4,T1C1R1,2026-10-24,E02,19,30,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,24
-P4,T1C1R1,2026-10-29,E03,24,31.8,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,25
-P4,T1C1R1,2026-11-03,E04,29,34.2,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,26
-P4,T1C1R1,2026-11-08,E05,34,36.88,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,27
-P4,T1C1R1,2026-11-13,E06,39,38.24,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,28
-P5,T1C1R1,2026-10-19,E01,14,41.75,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,29
-P5,T1C1R1,2026-10-24,E02,19,43.86,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,30
-P5,T1C1R1,2026-10-29,E03,24,45.8,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,31
-P5,T1C1R1,2026-11-03,E04,29,47.33,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,32
-P5,T1C1R1,2026-11-08,E05,34,49.2,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,33
-P5,T1C1R1,2026-11-13,E06,39,51.23,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,34
-P6,T1C1R1,2026-10-19,E01,14,28.95,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,35
-P6,T1C1R1,2026-10-24,E02,19,29.53,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,36
-P6,T1C1R1,2026-10-29,E03,24,30.51,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,37
-P6,T1C1R1,2026-11-03,E04,29,31.11,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,38
-P6,T1C1R1,2026-11-08,E05,34,35.26,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,39
-P6,T1C1R1,2026-11-13,E06,39,37.23,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,40
-P7,T1C1R2,2026-10-19,E01,14,30.46,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,41
-P7,T1C1R2,2026-10-24,E02,19,37.12,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,42
-P7,T1C1R2,2026-10-29,E03,24,37.34,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,43
-P7,T1C1R2,2026-11-03,E04,29,41.29,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,44
-P7,T1C1R2,2026-11-08,E05,34,43.87,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,45
-P7,T1C1R2,2026-11-13,E06,39,45.12,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,46
-P8,T1C1R2,2026-10-19,E01,14,15.1,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,47
-P8,T1C1R2,2026-10-24,E02,19,21.63,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,48
-P8,T1C1R2,2026-10-29,E03,24,22.18,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,49
-P8,T1C1R2,2026-11-03,E04,29,27.39,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,50
-P8,T1C1R2,2026-11-08,E05,34,32.89,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,51
-P8,T1C1R2,2026-11-13,E06,39,35.19,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,52
-P9,T1C1R2,2026-10-19,E01,14,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,53
-P9,T1C1R2,2026-10-24,E02,19,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,54
-P9,T1C1R2,2026-10-29,E03,24,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,55
-P9,T1C1R2,2026-11-03,E04,29,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,56
-P9,T1C1R2,2026-11-08,E05,34,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,57
-P9,T1C1R2,2026-11-13,E06,39,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,58
-P10,T1C1R3,2026-10-19,E01,14,24.32,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,59
-P10,T1C1R3,2026-10-24,E02,19,20,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,60
-P10,T1C1R3,2026-10-29,E03,24,28,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,61
-P10,T1C1R3,2026-11-03,E04,29,30.23,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,62
-P10,T1C1R3,2026-11-08,E05,34,33,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,63
-P10,T1C1R3,2026-11-13,E06,39,35.12,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,64
-P11,T1C1R3,2026-10-19,E01,14,20,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,65
-P11,T1C1R3,2026-10-24,E02,19,21.24,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,66
-P11,T1C1R3,2026-10-29,E03,24,22,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,67
-P11,T1C1R3,2026-11-03,E04,29,22.8,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,68
-P11,T1C1R3,2026-11-08,E05,34,27.29,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,69
-P11,T1C1R3,2026-11-13,E06,39,31.21,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,70
-P12,T1C1R3,2026-10-19,E01,14,15.14,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,71
-P12,T1C1R3,2026-10-24,E02,19,17.28,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,72
-P12,T1C1R3,2026-10-29,E03,24,22.06,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,73
-P12,T1C1R3,2026-11-03,E04,29,24.05,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,74
-P12,T1C1R3,2026-11-08,E05,34,28.82,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,75
-P12,T1C1R3,2026-11-13,E06,39,31.15,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,76
-P13,T1C2R1,2026-10-19,E01,14,15.19,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,77
-P13,T1C2R1,2026-10-24,E02,19,18,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,78
-P13,T1C2R1,2026-10-29,E03,24,21.22,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,79
-P13,T1C2R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,80
-P13,T1C2R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,81
-P13,T1C2R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,82
-P14,T1C2R1,2026-10-19,E01,14,16.12,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,83
-P14,T1C2R1,2026-10-24,E02,19,18,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,84
-P14,T1C2R1,2026-10-29,E03,24,21,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,85
-P14,T1C2R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,86
-P14,T1C2R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,87
-P14,T1C2R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,88
-P15,T1C2R1,2026-10-19,E01,14,16.12,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,89
-P15,T1C2R1,2026-10-24,E02,19,18.15,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,90
-P15,T1C2R1,2026-10-29,E03,24,20.1,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,91
-P15,T1C2R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,92
-P15,T1C2R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,93
-P15,T1C2R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,94
-P16,T1C2R2,2026-10-19,E01,14,15.42,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,95
-P16,T1C2R2,2026-10-24,E02,19,18.12,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,96
-P16,T1C2R2,2026-10-29,E03,24,20.22,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,97
-P16,T1C2R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,98
-P16,T1C2R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,99
-P16,T1C2R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,100
-P17,T1C2R2,2026-10-19,E01,14,13.17,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,101
-P17,T1C2R2,2026-10-24,E02,19,16.21,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,102
-P17,T1C2R2,2026-10-29,E03,24,18.32,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,103
-P17,T1C2R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,104
-P17,T1C2R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,105
-P17,T1C2R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,106
-P18,T1C2R2,2026-10-19,E01,14,14.1,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,107
-P18,T1C2R2,2026-10-24,E02,19,16,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,108
-P18,T1C2R2,2026-10-29,E03,24,18.1,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,109
-P18,T1C2R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,110
-P18,T1C2R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,111
-P18,T1C2R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,112
-P19,T1C2R3,2026-10-19,E01,14,15.12,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,113
-P19,T1C2R3,2026-10-24,E02,19,16,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,114
-P19,T1C2R3,2026-10-29,E03,24,18,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,115
-P19,T1C2R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,116
-P19,T1C2R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,117
-P19,T1C2R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,118
-P20,T1C2R3,2026-10-19,E01,14,15.21,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,119
-P20,T1C2R3,2026-10-24,E02,19,18.12,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,120
-P20,T1C2R3,2026-10-29,E03,24,20.32,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,121
-P20,T1C2R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,122
-P20,T1C2R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,123
-P20,T1C2R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,124
-P21,T1C2R3,2026-10-19,E01,14,16.28,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,125
-P21,T1C2R3,2026-10-24,E02,19,18.2,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,126
-P21,T1C2R3,2026-10-29,E03,24,20.12,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,127
-P21,T1C2R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,128
-P21,T1C2R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,129
-P21,T1C2R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,130
-P22,T1C3R1,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,131
-P22,T1C3R1,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,132
-P22,T1C3R1,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,133
-P22,T1C3R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,134
-P22,T1C3R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,135
-P22,T1C3R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,136
-P23,T1C3R1,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,137
-P23,T1C3R1,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,138
-P23,T1C3R1,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,139
-P23,T1C3R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,140
-P23,T1C3R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,141
-P23,T1C3R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,142
-P24,T1C3R1,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,143
-P24,T1C3R1,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,144
-P24,T1C3R1,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,145
-P24,T1C3R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,146
-P24,T1C3R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,147
-P24,T1C3R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,148
-P25,T1C3R2,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,149
-P25,T1C3R2,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,150
-P25,T1C3R2,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,151
-P25,T1C3R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,152
-P25,T1C3R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,153
-P25,T1C3R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,154
-P26,T1C3R2,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,155
-P26,T1C3R2,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,156
-P26,T1C3R2,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,157
-P26,T1C3R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,158
-P26,T1C3R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,159
-P26,T1C3R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,160
-P27,T1C3R2,2026-10-19,E01,14,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,161
-P27,T1C3R2,2026-10-24,E02,19,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,162
-P27,T1C3R2,2026-10-29,E03,24,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,163
-P27,T1C3R2,2026-11-03,E04,29,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,164
-P27,T1C3R2,2026-11-08,E05,34,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,165
-P27,T1C3R2,2026-11-13,E06,39,0,0,registrado,NA,bases_de_datos_01.xlsx,inst_002,166
-P28,T1C3R3,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,167
-P28,T1C3R3,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,168
-P28,T1C3R3,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,169
-P28,T1C3R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,170
-P28,T1C3R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,171
-P28,T1C3R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,172
-P29,T1C3R3,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,173
-P29,T1C3R3,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,174
-P29,T1C3R3,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,175
-P29,T1C3R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,176
-P29,T1C3R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,177
-P29,T1C3R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,178
-P30,T1C3R3,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,179
-P30,T1C3R3,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,180
-P30,T1C3R3,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,181
-P30,T1C3R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,182
-P30,T1C3R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,183
-P30,T1C3R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,184
-P31,T2C1R1,2026-10-19,E01,14,11,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,185
-P31,T2C1R1,2026-10-24,E02,19,16.22,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,186
-P31,T2C1R1,2026-10-29,E03,24,19.92,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,187
-P31,T2C1R1,2026-11-03,E04,29,26.94,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,188
-P31,T2C1R1,2026-11-08,E05,34,32.02,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,189
-P31,T2C1R1,2026-11-13,E06,39,38.12,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,190
-P32,T2C1R1,2026-10-19,E01,14,15.43,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,191
-P32,T2C1R1,2026-10-24,E02,19,17.81,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,192
-P32,T2C1R1,2026-10-29,E03,24,20.07,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,193
-P32,T2C1R1,2026-11-03,E04,29,22.29,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,194
-P32,T2C1R1,2026-11-08,E05,34,30.21,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,195
-P32,T2C1R1,2026-11-13,E06,39,36.85,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,196
-P33,T2C1R1,2026-10-19,E01,14,15.58,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,197
-P33,T2C1R1,2026-10-24,E02,19,17.17,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,198
-P33,T2C1R1,2026-10-29,E03,24,20.6,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,199
-P33,T2C1R1,2026-11-03,E04,29,25.17,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,200
-P33,T2C1R1,2026-11-08,E05,34,31.22,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,201
-P33,T2C1R1,2026-11-13,E06,39,38.32,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,202
-P34,T2C1R2,2026-10-19,E01,14,25.8,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,203
-P34,T2C1R2,2026-10-24,E02,19,32.65,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,204
-P34,T2C1R2,2026-10-29,E03,24,43,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,205
-P34,T2C1R2,2026-11-03,E04,29,46.14,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,206
-P34,T2C1R2,2026-11-08,E05,34,48.79,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,207
-P34,T2C1R2,2026-11-13,E06,39,52.92,9,registrado,NA,bases_de_datos_01.xlsx,inst_002,208
-P35,T2C1R2,2026-10-19,E01,14,18.11,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,209
-P35,T2C1R2,2026-10-24,E02,19,20.2,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,210
-P35,T2C1R2,2026-10-29,E03,24,22,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,211
-P35,T2C1R2,2026-11-03,E04,29,25,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,212
-P35,T2C1R2,2026-11-08,E05,34,30.22,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,213
-P35,T2C1R2,2026-11-13,E06,39,41.29,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,214
-P36,T2C1R2,2026-10-19,E01,14,28,4,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,215
-P36,T2C1R2,2026-10-24,E02,19,30,4,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,216
-P36,T2C1R2,2026-10-29,E03,24,31.74,5,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,217
-P36,T2C1R2,2026-11-03,E04,29,35.31,6,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,218
-P36,T2C1R2,2026-11-08,E05,34,38.29,8,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,219
-P36,T2C1R2,2026-11-13,E06,39,44.23,8,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,220
-P37,T2C1R3,2026-10-19,E01,14,25.23,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,221
-P37,T2C1R3,2026-10-24,E02,19,28.22,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,222
-P37,T2C1R3,2026-10-29,E03,24,30,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,223
-P37,T2C1R3,2026-11-03,E04,29,31.04,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,224
-P37,T2C1R3,2026-11-08,E05,34,34.84,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,225
-P37,T2C1R3,2026-11-13,E06,39,41.28,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,226
-P38,T2C1R3,2026-10-19,E01,14,17.47,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,227
-P38,T2C1R3,2026-10-24,E02,19,19.19,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,228
-P38,T2C1R3,2026-10-29,E03,24,21,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,229
-P38,T2C1R3,2026-11-03,E04,29,25.09,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,230
-P38,T2C1R3,2026-11-08,E05,34,30.12,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,231
-P38,T2C1R3,2026-11-13,E06,39,41.23,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,232
-P39,T2C1R3,2026-10-19,E01,14,32.03,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,233
-P39,T2C1R3,2026-10-24,E02,19,34,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,234
-P39,T2C1R3,2026-10-29,E03,24,36.69,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,235
-P39,T2C1R3,2026-11-03,E04,29,38.92,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,236
-P39,T2C1R3,2026-11-08,E05,34,42.98,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,237
-P39,T2C1R3,2026-11-13,E06,39,48.12,9,registrado,NA,bases_de_datos_01.xlsx,inst_002,238
-P40,T2C2R1,2026-10-19,E01,14,15.23,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,239
-P40,T2C2R1,2026-10-24,E02,19,19.21,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,240
-P40,T2C2R1,2026-10-29,E03,24,24.23,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,241
-P40,T2C2R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,242
-P40,T2C2R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,243
-P40,T2C2R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,244
-P41,T2C2R1,2026-10-19,E01,14,16.12,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,245
-P41,T2C2R1,2026-10-24,E02,19,19.23,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,246
-P41,T2C2R1,2026-10-29,E03,24,23.34,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,247
-P41,T2C2R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,248
-P41,T2C2R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,249
-P41,T2C2R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,250
-P42,T2C2R1,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,251
-P42,T2C2R1,2026-10-24,E02,19,16.18,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,252
-P42,T2C2R1,2026-10-29,E03,24,19.32,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,253
-P42,T2C2R1,2026-11-03,E04,29,24.21,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,254
-P42,T2C2R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,255
-P42,T2C2R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,256
-P43,T2C2R2,2026-10-19,E01,14,15.1,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,257
-P43,T2C2R2,2026-10-24,E02,19,19.29,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,258
-P43,T2C2R2,2026-10-29,E03,24,24.15,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,259
-P43,T2C2R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,260
-P43,T2C2R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,261
-P43,T2C2R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,262
-P44,T2C2R2,2026-10-19,E01,14,16.12,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,263
-P44,T2C2R2,2026-10-24,E02,19,20.13,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,264
-P44,T2C2R2,2026-10-29,E03,24,25.34,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,265
-P44,T2C2R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,266
-P44,T2C2R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,267
-P44,T2C2R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,268
-P45,T2C2R2,2026-10-19,E01,14,16.32,4,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,269
-P45,T2C2R2,2026-10-24,E02,19,20.12,6,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,270
-P45,T2C2R2,2026-10-29,E03,24,24.32,6,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,271
-P45,T2C2R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,272
-P45,T2C2R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,273
-P45,T2C2R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,274
-P46,T2C2R3,2026-10-19,E01,14,22.14,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,275
-P46,T2C2R3,2026-10-24,E02,19,25.12,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,276
-P46,T2C2R3,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,277
-P46,T2C2R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,278
-P46,T2C2R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,279
-P46,T2C2R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,280
-P47,T2C2R3,2026-10-19,E01,14,14.21,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,281
-P47,T2C2R3,2026-10-24,E02,19,17.2,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,282
-P47,T2C2R3,2026-10-29,E03,24,22,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,283
-P47,T2C2R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,284
-P47,T2C2R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,285
-P47,T2C2R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,286
-P48,T2C2R3,2026-10-19,E01,14,16,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,287
-P48,T2C2R3,2026-10-24,E02,19,20.52,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,288
-P48,T2C2R3,2026-10-29,E03,24,26.1,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,289
-P48,T2C2R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,290
-P48,T2C2R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,291
-P48,T2C2R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,292
-P49,T2C3R1,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,293
-P49,T2C3R1,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,294
-P49,T2C3R1,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,295
-P49,T2C3R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,296
-P49,T2C3R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,297
-P49,T2C3R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,298
-P50,T2C3R1,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,299
-P50,T2C3R1,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,300
-P50,T2C3R1,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,301
-P50,T2C3R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,302
-P50,T2C3R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,303
-P50,T2C3R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,304
-P51,T2C3R1,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,305
-P51,T2C3R1,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,306
-P51,T2C3R1,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,307
-P51,T2C3R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,308
-P51,T2C3R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,309
-P51,T2C3R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,310
-P52,T2C3R2,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,311
-P52,T2C3R2,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,312
-P52,T2C3R2,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,313
-P52,T2C3R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,314
-P52,T2C3R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,315
-P52,T2C3R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,316
-P53,T2C3R2,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,317
-P53,T2C3R2,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,318
-P53,T2C3R2,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,319
-P53,T2C3R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,320
-P53,T2C3R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,321
-P53,T2C3R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,322
-P54,T2C3R2,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,323
-P54,T2C3R2,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,324
-P54,T2C3R2,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,325
-P54,T2C3R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,326
-P54,T2C3R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,327
-P54,T2C3R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,328
-P55,T2C3R3,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,329
-P55,T2C3R3,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,330
-P55,T2C3R3,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,331
-P55,T2C3R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,332
-P55,T2C3R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,333
-P55,T2C3R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,334
-P56,T2C3R3,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,335
-P56,T2C3R3,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,336
-P56,T2C3R3,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,337
-P56,T2C3R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,338
-P56,T2C3R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,339
-P56,T2C3R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,340
-P57,T2C3R3,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,341
-P57,T2C3R3,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,342
-P57,T2C3R3,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,343
-P57,T2C3R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,344
-P57,T2C3R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,345
-P57,T2C3R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,346
-P58,T3C1R1,2026-10-19,E01,14,21.83,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,347
-P58,T3C1R1,2026-10-24,E02,19,24.16,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,348
-P58,T3C1R1,2026-10-29,E03,24,27.76,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,349
-P58,T3C1R1,2026-11-03,E04,29,31,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,350
-P58,T3C1R1,2026-11-08,E05,34,34.23,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,351
-P58,T3C1R1,2026-11-13,E06,39,36.28,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,352
-P59,T3C1R1,2026-10-19,E01,14,8.71,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,353
-P59,T3C1R1,2026-10-24,E02,19,12.6,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,354
-P59,T3C1R1,2026-10-29,E03,24,14.53,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,355
-P59,T3C1R1,2026-11-03,E04,29,17.83,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,356
-P59,T3C1R1,2026-11-08,E05,34,20.12,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,357
-P59,T3C1R1,2026-11-13,E06,39,24.28,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,358
-P60,T3C1R1,2026-10-19,E01,14,7.51,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,359
-P60,T3C1R1,2026-10-24,E02,19,10.57,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,360
-P60,T3C1R1,2026-10-29,E03,24,15.09,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,361
-P60,T3C1R1,2026-11-03,E04,29,17.4,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,362
-P60,T3C1R1,2026-11-08,E05,34,20.82,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,363
-P60,T3C1R1,2026-11-13,E06,39,23.17,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,364
-P61,T3C1R2,2026-10-19,E01,14,25.2,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,365
-P61,T3C1R2,2026-10-24,E02,19,27.1,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,366
-P61,T3C1R2,2026-10-29,E03,24,30,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,367
-P61,T3C1R2,2026-11-03,E04,29,32.7,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,368
-P61,T3C1R2,2026-11-08,E05,34,34.12,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,369
-P61,T3C1R2,2026-11-13,E06,39,36.1,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,370
-P62,T3C1R2,2026-10-19,E01,14,14.13,3,registrado,NA,bases_de_datos_01.xlsx,inst_002,371
-P62,T3C1R2,2026-10-24,E02,19,18.82,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,372
-P62,T3C1R2,2026-10-29,E03,24,24.65,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,373
-P62,T3C1R2,2026-11-03,E04,29,26,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,374
-P62,T3C1R2,2026-11-08,E05,34,24.21,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,375
-P62,T3C1R2,2026-11-13,E06,39,27.12,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,376
-P63,T3C1R2,2026-10-19,E01,14,23.22,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,377
-P63,T3C1R2,2026-10-24,E02,19,25.8,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,378
-P63,T3C1R2,2026-10-29,E03,24,27.61,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,379
-P63,T3C1R2,2026-11-03,E04,29,29.21,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,380
-P63,T3C1R2,2026-11-08,E05,34,31.28,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,381
-P63,T3C1R2,2026-11-13,E06,39,33.12,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,382
-P64,T3C1R3,2026-10-19,E01,14,33.84,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,383
-P64,T3C1R3,2026-10-24,E02,19,38,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,384
-P64,T3C1R3,2026-10-29,E03,24,40,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,385
-P64,T3C1R3,2026-11-03,E04,29,43.69,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,386
-P64,T3C1R3,2026-11-08,E05,34,45.21,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,387
-P64,T3C1R3,2026-11-13,E06,39,47.12,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,388
-P65,T3C1R3,2026-10-19,E01,14,21.67,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,389
-P65,T3C1R3,2026-10-24,E02,19,25,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,390
-P65,T3C1R3,2026-10-29,E03,24,27.03,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,391
-P65,T3C1R3,2026-11-03,E04,29,30.71,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,392
-P65,T3C1R3,2026-11-08,E05,34,32.81,7,registrado,NA,bases_de_datos_01.xlsx,inst_002,393
-P65,T3C1R3,2026-11-13,E06,39,35.12,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,394
-P66,T3C1R3,2026-10-19,E01,14,23.1,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,395
-P66,T3C1R3,2026-10-24,E02,19,28.42,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,396
-P66,T3C1R3,2026-10-29,E03,24,29,6,registrado,NA,bases_de_datos_01.xlsx,inst_002,397
-P66,T3C1R3,2026-11-03,E04,29,34.52,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,398
-P66,T3C1R3,2026-11-08,E05,34,37.21,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,399
-P66,T3C1R3,2026-11-13,E06,39,39.1,8,registrado,NA,bases_de_datos_01.xlsx,inst_002,400
-P67,T3C2R1,2026-10-19,E01,14,13.42,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,401
-P67,T3C2R1,2026-10-24,E02,19,15.52,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,402
-P67,T3C2R1,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,403
-P67,T3C2R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,404
-P67,T3C2R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,405
-P67,T3C2R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,406
-P68,T3C2R1,2026-10-19,E01,14,14.67,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,407
-P68,T3C2R1,2026-10-24,E02,19,16.12,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,408
-P68,T3C2R1,2026-10-29,E03,24,19.4,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,409
-P68,T3C2R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,410
-P68,T3C2R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,411
-P68,T3C2R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,412
-P69,T3C2R1,2026-10-19,E01,14,15,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,413
-P69,T3C2R1,2026-10-24,E02,19,17.32,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,414
-P69,T3C2R1,2026-10-29,E03,24,19.35,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,415
-P69,T3C2R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,416
-P69,T3C2R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,417
-P69,T3C2R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,418
-P70,T3C2R2,2026-10-19,E01,14,13.42,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,419
-P70,T3C2R2,2026-10-24,E02,19,16.22,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,420
-P70,T3C2R2,2026-10-29,E03,24,19,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,421
-P70,T3C2R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,422
-P70,T3C2R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,423
-P70,T3C2R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,424
-P71,T3C2R2,2026-10-19,E01,14,15.32,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,425
-P71,T3C2R2,2026-10-24,E02,19,18.24,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,426
-P71,T3C2R2,2026-10-29,E03,24,21,5,registrado,NA,bases_de_datos_01.xlsx,inst_002,427
-P71,T3C2R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,428
-P71,T3C2R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,429
-P71,T3C2R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,430
-P72,T3C2R2,2026-10-19,E01,14,13.21,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,431
-P72,T3C2R2,2026-10-24,E02,19,16.22,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,432
-P72,T3C2R2,2026-10-29,E03,24,20,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,433
-P72,T3C2R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,434
-P72,T3C2R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,435
-P72,T3C2R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,436
-P73,T3C2R3,2026-10-19,E01,14,14.2,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,437
-P73,T3C2R3,2026-10-24,E02,19,17.23,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,438
-P73,T3C2R3,2026-10-29,E03,24,20.32,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,439
-P73,T3C2R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,440
-P73,T3C2R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,441
-P73,T3C2R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,442
-P74,T3C2R3,2026-10-19,E01,14,14.32,2,registrado,NA,bases_de_datos_01.xlsx,inst_002,443
-P74,T3C2R3,2026-10-24,E02,19,16.23,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,444
-P74,T3C2R3,2026-10-29,E03,24,20.1,4,registrado,NA,bases_de_datos_01.xlsx,inst_002,445
-P74,T3C2R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,446
-P74,T3C2R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,447
-P74,T3C2R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,448
-P75,T3C2R3,2026-10-19,E01,14,15.13,2,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,449
-P75,T3C2R3,2026-10-24,E02,19,17.22,4,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,450
-P75,T3C2R3,2026-10-29,E03,24,21,5,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_01.xlsx,inst_002,451
-P75,T3C2R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,452
-P75,T3C2R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,453
-P75,T3C2R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,454
-P76,T3C3R1,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,455
-P76,T3C3R1,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,456
-P76,T3C3R1,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,457
-P76,T3C3R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,458
-P76,T3C3R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,459
-P76,T3C3R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,460
-P77,T3C3R1,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,461
-P77,T3C3R1,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,462
-P77,T3C3R1,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,463
-P77,T3C3R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,464
-P77,T3C3R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,465
-P77,T3C3R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,466
-P78,T3C3R1,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,467
-P78,T3C3R1,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,468
-P78,T3C3R1,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,469
-P78,T3C3R1,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,470
-P78,T3C3R1,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,471
-P78,T3C3R1,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,472
-P79,T3C3R2,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,473
-P79,T3C3R2,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,474
-P79,T3C3R2,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,475
-P79,T3C3R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,476
-P79,T3C3R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,477
-P79,T3C3R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,478
-P80,T3C3R2,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,479
-P80,T3C3R2,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,480
-P80,T3C3R2,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,481
-P80,T3C3R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,482
-P80,T3C3R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,483
-P80,T3C3R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,484
-P81,T3C3R2,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,485
-P81,T3C3R2,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,486
-P81,T3C3R2,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,487
-P81,T3C3R2,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,488
-P81,T3C3R2,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,489
-P81,T3C3R2,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,490
-P82,T3C3R3,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,491
-P82,T3C3R3,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,492
-P82,T3C3R3,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,493
-P82,T3C3R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,494
-P82,T3C3R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,495
-P82,T3C3R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,496
-P83,T3C3R3,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,497
-P83,T3C3R3,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,498
-P83,T3C3R3,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,499
-P83,T3C3R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,500
-P83,T3C3R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,501
-P83,T3C3R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,502
-P84,T3C3R3,2026-10-19,E01,14,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,503
-P84,T3C3R3,2026-10-24,E02,19,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,504
-P84,T3C3R3,2026-10-29,E03,24,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,505
-P84,T3C3R3,2026-11-03,E04,29,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,506
-P84,T3C3R3,2026-11-08,E05,34,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,507
-P84,T3C3R3,2026-11-13,E06,39,NA,NA,sin_medicion,Medición ausente o pendiente de revisión,bases_de_datos_01.xlsx,inst_002,508
+P1,T0C0R1,2026-10-19,E01,14,15,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,2
+P1,T0C0R1,2026-10-24,E02,19,15.8,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,3
+P1,T0C0R1,2026-10-29,E03,24,17.79,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,4
+P1,T0C0R1,2026-11-03,E04,29,19.21,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,5
+P1,T0C0R1,2026-11-08,E05,34,20.6,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,6
+P1,T0C0R1,2026-11-13,E06,39,21.8,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,7
+P2,T0C0R1,2026-10-19,E01,14,14.14,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,8
+P2,T0C0R1,2026-10-24,E02,19,20,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,9
+P2,T0C0R1,2026-10-29,E03,24,22.8,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,10
+P2,T0C0R1,2026-11-03,E04,29,23.8,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,11
+P2,T0C0R1,2026-11-08,E05,34,24.8,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,12
+P2,T0C0R1,2026-11-13,E06,39,25.6,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,13
+P3,T0C0R1,2026-10-19,E01,14,22.2,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,14
+P3,T0C0R1,2026-10-24,E02,19,24,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,15
+P3,T0C0R1,2026-10-29,E03,24,25.53,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,16
+P3,T0C0R1,2026-11-03,E04,29,26.53,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,17
+P3,T0C0R1,2026-11-08,E05,34,27,6,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_03.xlsx,inst_002,18
+P3,T0C0R1,2026-11-13,E06,39,28,7,pendiente_revision,Consultar el reporte de validación por hoja y fila.,bases_de_datos_03.xlsx,inst_002,19
+P4,T1C1R1,2026-10-19,E01,14,25.17,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,20
+P4,T1C1R1,2026-10-24,E02,19,30,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,21
+P4,T1C1R1,2026-10-29,E03,24,31.8,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,22
+P4,T1C1R1,2026-11-03,E04,29,34.2,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,23
+P4,T1C1R1,2026-11-08,E05,34,36.88,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,24
+P4,T1C1R1,2026-11-13,E06,39,38.24,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,25
+P5,T1C1R1,2026-10-19,E01,14,41.75,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,26
+P5,T1C1R1,2026-10-24,E02,19,43.86,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,27
+P5,T1C1R1,2026-10-29,E03,24,45.8,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,28
+P5,T1C1R1,2026-11-03,E04,29,47.33,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,29
+P5,T1C1R1,2026-11-08,E05,34,49.2,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,30
+P5,T1C1R1,2026-11-13,E06,39,51.23,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,31
+P6,T1C1R1,2026-10-19,E01,14,28.95,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,32
+P6,T1C1R1,2026-10-24,E02,19,29.53,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,33
+P6,T1C1R1,2026-10-29,E03,24,30.51,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,34
+P6,T1C1R1,2026-11-03,E04,29,31.11,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,35
+P6,T1C1R1,2026-11-08,E05,34,35.26,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,36
+P6,T1C1R1,2026-11-13,E06,39,37.23,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,37
+P7,T1C1R2,2026-10-19,E01,14,30.46,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,38
+P7,T1C1R2,2026-10-24,E02,19,37.12,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,39
+P7,T1C1R2,2026-10-29,E03,24,37.34,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,40
+P7,T1C1R2,2026-11-03,E04,29,41.29,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,41
+P7,T1C1R2,2026-11-08,E05,34,43.87,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,42
+P7,T1C1R2,2026-11-13,E06,39,45.12,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,43
+P8,T1C1R2,2026-10-19,E01,14,15.1,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,44
+P8,T1C1R2,2026-10-24,E02,19,21.63,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,45
+P8,T1C1R2,2026-10-29,E03,24,22.18,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,46
+P8,T1C1R2,2026-11-03,E04,29,27.39,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,47
+P8,T1C1R2,2026-11-08,E05,34,32.89,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,48
+P8,T1C1R2,2026-11-13,E06,39,35.19,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,49
+P9,T1C1R2,2026-10-19,E01,14,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,50
+P9,T1C1R2,2026-10-24,E02,19,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,51
+P9,T1C1R2,2026-10-29,E03,24,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,52
+P9,T1C1R2,2026-11-03,E04,29,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,53
+P9,T1C1R2,2026-11-08,E05,34,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,54
+P9,T1C1R2,2026-11-13,E06,39,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,55
+P10,T1C1R3,2026-10-19,E01,14,24.32,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,56
+P10,T1C1R3,2026-10-24,E02,19,20,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,57
+P10,T1C1R3,2026-10-29,E03,24,28,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,58
+P10,T1C1R3,2026-11-03,E04,29,30.23,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,59
+P10,T1C1R3,2026-11-08,E05,34,33,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,60
+P10,T1C1R3,2026-11-13,E06,39,35.12,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,61
+P11,T1C1R3,2026-10-19,E01,14,20,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,62
+P11,T1C1R3,2026-10-24,E02,19,21.24,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,63
+P11,T1C1R3,2026-10-29,E03,24,22,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,64
+P11,T1C1R3,2026-11-03,E04,29,22.8,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,65
+P11,T1C1R3,2026-11-08,E05,34,27.29,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,66
+P11,T1C1R3,2026-11-13,E06,39,31.21,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,67
+P12,T1C1R3,2026-10-19,E01,14,15.14,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,68
+P12,T1C1R3,2026-10-24,E02,19,17.28,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,69
+P12,T1C1R3,2026-10-29,E03,24,22.06,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,70
+P12,T1C1R3,2026-11-03,E04,29,24.05,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,71
+P12,T1C1R3,2026-11-08,E05,34,28.82,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,72
+P12,T1C1R3,2026-11-13,E06,39,31.15,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,73
+P13,T1C2R1,2026-10-19,E01,14,15.19,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,74
+P13,T1C2R1,2026-10-24,E02,19,18,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,75
+P13,T1C2R1,2026-10-29,E03,24,21.22,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,76
+P13,T1C2R1,2026-11-03,E04,29,22.44,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,77
+P13,T1C2R1,2026-11-08,E05,34,24.66,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,78
+P13,T1C2R1,2026-11-13,E06,39,26.88,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,79
+P14,T1C2R1,2026-10-19,E01,14,16.12,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,80
+P14,T1C2R1,2026-10-24,E02,19,18,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,81
+P14,T1C2R1,2026-10-29,E03,24,21,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,82
+P14,T1C2R1,2026-11-03,E04,29,22.12,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,83
+P14,T1C2R1,2026-11-08,E05,34,23.12,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,84
+P14,T1C2R1,2026-11-13,E06,39,24.77,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,85
+P15,T1C2R1,2026-10-19,E01,14,16.12,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,86
+P15,T1C2R1,2026-10-24,E02,19,18.15,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,87
+P15,T1C2R1,2026-10-29,E03,24,20.1,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,88
+P15,T1C2R1,2026-11-03,E04,29,21.12,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,89
+P15,T1C2R1,2026-11-08,E05,34,23.12,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,90
+P15,T1C2R1,2026-11-13,E06,39,24.14,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,91
+P16,T1C2R2,2026-10-19,E01,14,15.42,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,92
+P16,T1C2R2,2026-10-24,E02,19,18.12,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,93
+P16,T1C2R2,2026-10-29,E03,24,20.22,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,94
+P16,T1C2R2,2026-11-03,E04,29,22.32,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,95
+P16,T1C2R2,2026-11-08,E05,34,24.42,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,96
+P16,T1C2R2,2026-11-13,E06,39,26.52,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,97
+P17,T1C2R2,2026-10-19,E01,14,13.17,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,98
+P17,T1C2R2,2026-10-24,E02,19,16.21,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,99
+P17,T1C2R2,2026-10-29,E03,24,18.32,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,100
+P17,T1C2R2,2026-11-03,E04,29,20.43,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,101
+P17,T1C2R2,2026-11-08,E05,34,22.54,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,102
+P17,T1C2R2,2026-11-13,E06,39,24.65,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,103
+P18,T1C2R2,2026-10-19,E01,14,14.1,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,104
+P18,T1C2R2,2026-10-24,E02,19,16,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,105
+P18,T1C2R2,2026-10-29,E03,24,18.1,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,106
+P18,T1C2R2,2026-11-03,E04,29,20.2,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,107
+P18,T1C2R2,2026-11-08,E05,34,22.3,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,108
+P18,T1C2R2,2026-11-13,E06,39,24.4,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,109
+P19,T1C2R3,2026-10-19,E01,14,15.12,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,110
+P19,T1C2R3,2026-10-24,E02,19,16,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,111
+P19,T1C2R3,2026-10-29,E03,24,18,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,112
+P19,T1C2R3,2026-11-03,E04,29,20,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,113
+P19,T1C2R3,2026-11-08,E05,34,22,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,114
+P19,T1C2R3,2026-11-13,E06,39,24,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,115
+P20,T1C2R3,2026-10-19,E01,14,15.21,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,116
+P20,T1C2R3,2026-10-24,E02,19,18.12,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,117
+P20,T1C2R3,2026-10-29,E03,24,20.32,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,118
+P20,T1C2R3,2026-11-03,E04,29,22.52,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,119
+P20,T1C2R3,2026-11-08,E05,34,24.72,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,120
+P20,T1C2R3,2026-11-13,E06,39,26.92,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,121
+P21,T1C2R3,2026-10-19,E01,14,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,122
+P21,T1C2R3,2026-10-24,E02,19,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,123
+P21,T1C2R3,2026-10-29,E03,24,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,124
+P21,T1C2R3,2026-11-03,E04,29,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,125
+P21,T1C2R3,2026-11-08,E05,34,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,126
+P21,T1C2R3,2026-11-13,E06,39,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,127
+P22,T1C3R1,2026-10-19,E01,14,14.9,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,128
+P22,T1C3R1,2026-10-24,E02,19,15,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,129
+P22,T1C3R1,2026-10-29,E03,24,15,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,130
+P22,T1C3R1,2026-11-03,E04,29,16.32,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,131
+P22,T1C3R1,2026-11-08,E05,34,17.21,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,132
+P22,T1C3R1,2026-11-13,E06,39,18.23,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,133
+P23,T1C3R1,2026-10-19,E01,14,15.05,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,134
+P23,T1C3R1,2026-10-24,E02,19,16,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,135
+P23,T1C3R1,2026-10-29,E03,24,17.7,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,136
+P23,T1C3R1,2026-11-03,E04,29,18.84,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,137
+P23,T1C3R1,2026-11-08,E05,34,19.57,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,138
+P23,T1C3R1,2026-11-13,E06,39,21.32,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,139
+P24,T1C3R1,2026-10-19,E01,14,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,140
+P24,T1C3R1,2026-10-24,E02,19,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,141
+P24,T1C3R1,2026-10-29,E03,24,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,142
+P24,T1C3R1,2026-11-03,E04,29,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,143
+P24,T1C3R1,2026-11-08,E05,34,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,144
+P24,T1C3R1,2026-11-13,E06,39,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,145
+P25,T1C3R2,2026-10-19,E01,14,15.34,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,146
+P25,T1C3R2,2026-10-24,E02,19,16.1,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,147
+P25,T1C3R2,2026-10-29,E03,24,22.74,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,148
+P25,T1C3R2,2026-11-03,E04,29,23.23,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,149
+P25,T1C3R2,2026-11-08,E05,34,25.12,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,150
+P25,T1C3R2,2026-11-13,E06,39,26.54,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,151
+P26,T1C3R2,2026-10-19,E01,14,15.1,1,registrado,NA,bases_de_datos_03.xlsx,inst_002,152
+P26,T1C3R2,2026-10-24,E02,19,16.2,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,153
+P26,T1C3R2,2026-10-29,E03,24,17.18,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,154
+P26,T1C3R2,2026-11-03,E04,29,18.2,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,155
+P26,T1C3R2,2026-11-08,E05,34,19.22,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,156
+P26,T1C3R2,2026-11-13,E06,39,20.24,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,157
+P27,T1C3R2,2026-10-19,E01,14,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,158
+P27,T1C3R2,2026-10-24,E02,19,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,159
+P27,T1C3R2,2026-10-29,E03,24,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,160
+P27,T1C3R2,2026-11-03,E04,29,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,161
+P27,T1C3R2,2026-11-08,E05,34,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,162
+P27,T1C3R2,2026-11-13,E06,39,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,163
+P28,T1C3R3,2026-10-19,E01,14,19.69,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,164
+P28,T1C3R3,2026-10-24,E02,19,20,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,165
+P28,T1C3R3,2026-10-29,E03,24,29.58,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,166
+P28,T1C3R3,2026-11-03,E04,29,30,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,167
+P28,T1C3R3,2026-11-08,E05,34,31,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,168
+P28,T1C3R3,2026-11-13,E06,39,33,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,169
+P29,T1C3R3,2026-10-19,E01,14,8,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,170
+P29,T1C3R3,2026-10-24,E02,19,10,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,171
+P29,T1C3R3,2026-10-29,E03,24,16.2,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,172
+P29,T1C3R3,2026-11-03,E04,29,18.99,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,173
+P29,T1C3R3,2026-11-08,E05,34,20.21,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,174
+P29,T1C3R3,2026-11-13,E06,39,21.56,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,175
+P30,T1C3R3,2026-10-19,E01,14,5.2,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,176
+P30,T1C3R3,2026-10-24,E02,19,14.3,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,177
+P30,T1C3R3,2026-10-29,E03,24,20,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,178
+P30,T1C3R3,2026-11-03,E04,29,24.1,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,179
+P30,T1C3R3,2026-11-08,E05,34,26.21,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,180
+P30,T1C3R3,2026-11-13,E06,39,28.12,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,181
+P31,T2C1R1,2026-10-19,E01,14,11,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,182
+P31,T2C1R1,2026-10-24,E02,19,16.22,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,183
+P31,T2C1R1,2026-10-29,E03,24,19.92,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,184
+P31,T2C1R1,2026-11-03,E04,29,26.94,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,185
+P31,T2C1R1,2026-11-08,E05,34,32.02,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,186
+P31,T2C1R1,2026-11-13,E06,39,38.12,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,187
+P32,T2C1R1,2026-10-19,E01,14,15.43,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,188
+P32,T2C1R1,2026-10-24,E02,19,17.81,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,189
+P32,T2C1R1,2026-10-29,E03,24,20.07,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,190
+P32,T2C1R1,2026-11-03,E04,29,22.29,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,191
+P32,T2C1R1,2026-11-08,E05,34,30.21,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,192
+P32,T2C1R1,2026-11-13,E06,39,36.85,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,193
+P33,T2C1R1,2026-10-19,E01,14,15.58,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,194
+P33,T2C1R1,2026-10-24,E02,19,17.17,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,195
+P33,T2C1R1,2026-10-29,E03,24,20.6,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,196
+P33,T2C1R1,2026-11-03,E04,29,25.17,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,197
+P33,T2C1R1,2026-11-08,E05,34,31.22,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,198
+P33,T2C1R1,2026-11-13,E06,39,38.32,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,199
+P34,T2C1R2,2026-10-19,E01,14,25.8,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,200
+P34,T2C1R2,2026-10-24,E02,19,32.65,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,201
+P34,T2C1R2,2026-10-29,E03,24,43,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,202
+P34,T2C1R2,2026-11-03,E04,29,46.14,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,203
+P34,T2C1R2,2026-11-08,E05,34,48.79,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,204
+P34,T2C1R2,2026-11-13,E06,39,52.92,9,registrado,NA,bases_de_datos_03.xlsx,inst_002,205
+P35,T2C1R2,2026-10-19,E01,14,18.11,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,206
+P35,T2C1R2,2026-10-24,E02,19,20.2,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,207
+P35,T2C1R2,2026-10-29,E03,24,22,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,208
+P35,T2C1R2,2026-11-03,E04,29,25,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,209
+P35,T2C1R2,2026-11-08,E05,34,30.22,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,210
+P35,T2C1R2,2026-11-13,E06,39,41.29,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,211
+P36,T2C1R2,2026-10-19,E01,14,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,212
+P36,T2C1R2,2026-10-24,E02,19,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,213
+P36,T2C1R2,2026-10-29,E03,24,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,214
+P36,T2C1R2,2026-11-03,E04,29,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,215
+P36,T2C1R2,2026-11-08,E05,34,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,216
+P36,T2C1R2,2026-11-13,E06,39,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,217
+P37,T2C1R3,2026-10-19,E01,14,25.23,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,218
+P37,T2C1R3,2026-10-24,E02,19,28.22,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,219
+P37,T2C1R3,2026-10-29,E03,24,30,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,220
+P37,T2C1R3,2026-11-03,E04,29,31.04,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,221
+P37,T2C1R3,2026-11-08,E05,34,34.84,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,222
+P37,T2C1R3,2026-11-13,E06,39,41.28,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,223
+P38,T2C1R3,2026-10-19,E01,14,17.47,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,224
+P38,T2C1R3,2026-10-24,E02,19,19.19,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,225
+P38,T2C1R3,2026-10-29,E03,24,21,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,226
+P38,T2C1R3,2026-11-03,E04,29,25.09,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,227
+P38,T2C1R3,2026-11-08,E05,34,30.12,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,228
+P38,T2C1R3,2026-11-13,E06,39,41.23,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,229
+P39,T2C1R3,2026-10-19,E01,14,32.03,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,230
+P39,T2C1R3,2026-10-24,E02,19,34,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,231
+P39,T2C1R3,2026-10-29,E03,24,36.69,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,232
+P39,T2C1R3,2026-11-03,E04,29,38.92,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,233
+P39,T2C1R3,2026-11-08,E05,34,42.98,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,234
+P39,T2C1R3,2026-11-13,E06,39,48.12,9,registrado,NA,bases_de_datos_03.xlsx,inst_002,235
+P40,T2C2R1,2026-10-19,E01,14,15.23,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,236
+P40,T2C2R1,2026-10-24,E02,19,19.21,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,237
+P40,T2C2R1,2026-10-29,E03,24,21.23,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,238
+P40,T2C2R1,2026-11-03,E04,29,23.25,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,239
+P40,T2C2R1,2026-11-08,E05,34,25.27,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,240
+P40,T2C2R1,2026-11-13,E06,39,27.29,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,241
+P41,T2C2R1,2026-10-19,E01,14,16.12,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,242
+P41,T2C2R1,2026-10-24,E02,19,19.23,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,243
+P41,T2C2R1,2026-10-29,E03,24,21.34,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,244
+P41,T2C2R1,2026-11-03,E04,29,23.45,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,245
+P41,T2C2R1,2026-11-08,E05,34,25.66,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,246
+P41,T2C2R1,2026-11-13,E06,39,27.67,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,247
+P42,T2C2R1,2026-10-19,E01,14,29.78,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,248
+P42,T2C2R1,2026-10-24,E02,19,16.18,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,249
+P42,T2C2R1,2026-10-29,E03,24,19.32,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,250
+P42,T2C2R1,2026-11-03,E04,29,21.21,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,251
+P42,T2C2R1,2026-11-08,E05,34,23.1,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,252
+P42,T2C2R1,2026-11-13,E06,39,24.99,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,253
+P43,T2C2R2,2026-10-19,E01,14,15.1,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,254
+P43,T2C2R2,2026-10-24,E02,19,19.29,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,255
+P43,T2C2R2,2026-10-29,E03,24,24.15,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,256
+P43,T2C2R2,2026-11-03,E04,29,29.01,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,257
+P43,T2C2R2,2026-11-08,E05,34,33.87,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,258
+P43,T2C2R2,2026-11-13,E06,39,38.73,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,259
+P44,T2C2R2,2026-10-19,E01,14,16.12,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,260
+P44,T2C2R2,2026-10-24,E02,19,20.13,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,261
+P44,T2C2R2,2026-10-29,E03,24,25.34,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,262
+P44,T2C2R2,2026-11-03,E04,29,30.55,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,263
+P44,T2C2R2,2026-11-08,E05,34,35.76,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,264
+P44,T2C2R2,2026-11-13,E06,39,40.97,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,265
+P45,T2C2R2,2026-10-19,E01,14,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,266
+P45,T2C2R2,2026-10-24,E02,19,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,267
+P45,T2C2R2,2026-10-29,E03,24,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,268
+P45,T2C2R2,2026-11-03,E04,29,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,269
+P45,T2C2R2,2026-11-08,E05,34,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,270
+P45,T2C2R2,2026-11-13,E06,39,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,271
+P46,T2C2R3,2026-10-19,E01,14,22.14,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,272
+P46,T2C2R3,2026-10-24,E02,19,25.12,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,273
+P46,T2C2R3,2026-10-29,E03,24,28.1,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,274
+P46,T2C2R3,2026-11-03,E04,29,31.08,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,275
+P46,T2C2R3,2026-11-08,E05,34,34.06,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,276
+P46,T2C2R3,2026-11-13,E06,39,37.04,9,registrado,NA,bases_de_datos_03.xlsx,inst_002,277
+P47,T2C2R3,2026-10-19,E01,14,14.21,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,278
+P47,T2C2R3,2026-10-24,E02,19,17.2,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,279
+P47,T2C2R3,2026-10-29,E03,24,22,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,280
+P47,T2C2R3,2026-11-03,E04,29,25.59,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,281
+P47,T2C2R3,2026-11-08,E05,34,29.4883333333333,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,282
+P47,T2C2R3,2026-11-13,E06,39,33.3833333333333,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,283
+P48,T2C2R3,2026-10-19,E01,14,16,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,284
+P48,T2C2R3,2026-10-24,E02,19,20.52,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,285
+P48,T2C2R3,2026-10-29,E03,24,26.1,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,286
+P48,T2C2R3,2026-11-03,E04,29,31.68,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,287
+P48,T2C2R3,2026-11-08,E05,34,37.26,9,registrado,NA,bases_de_datos_03.xlsx,inst_002,288
+P48,T2C2R3,2026-11-13,E06,39,42.84,9,registrado,NA,bases_de_datos_03.xlsx,inst_002,289
+P49,T2C3R1,2026-10-19,E01,14,8,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,290
+P49,T2C3R1,2026-10-24,E02,19,9.48,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,291
+P49,T2C3R1,2026-10-29,E03,24,13.23,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,292
+P49,T2C3R1,2026-11-03,E04,29,15.1,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,293
+P49,T2C3R1,2026-11-08,E05,34,19.23,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,294
+P49,T2C3R1,2026-11-13,E06,39,23.12,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,295
+P50,T2C3R1,2026-10-19,E01,14,12.1,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,296
+P50,T2C3R1,2026-10-24,E02,19,14.12,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,297
+P50,T2C3R1,2026-10-29,E03,24,16.33,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,298
+P50,T2C3R1,2026-11-03,E04,29,19.62,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,299
+P50,T2C3R1,2026-11-08,E05,34,23.12,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,300
+P50,T2C3R1,2026-11-13,E06,39,26.23,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,301
+P51,T2C3R1,2026-10-19,E01,14,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,302
+P51,T2C3R1,2026-10-24,E02,19,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,303
+P51,T2C3R1,2026-10-29,E03,24,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,304
+P51,T2C3R1,2026-11-03,E04,29,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,305
+P51,T2C3R1,2026-11-08,E05,34,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,306
+P51,T2C3R1,2026-11-13,E06,39,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,307
+P52,T2C3R2,2026-10-19,E01,14,23.23,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,308
+P52,T2C3R2,2026-10-24,E02,19,26,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,309
+P52,T2C3R2,2026-10-29,E03,24,29.32,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,310
+P52,T2C3R2,2026-11-03,E04,29,32.1,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,311
+P52,T2C3R2,2026-11-08,E05,34,36.12,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,312
+P52,T2C3R2,2026-11-13,E06,39,40.12,9,registrado,NA,bases_de_datos_03.xlsx,inst_002,313
+P53,T2C3R2,2026-10-19,E01,14,10.64,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,314
+P53,T2C3R2,2026-10-24,E02,19,11.24,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,315
+P53,T2C3R2,2026-10-29,E03,24,15.51,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,316
+P53,T2C3R2,2026-11-03,E04,29,17.42,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,317
+P53,T2C3R2,2026-11-08,E05,34,20.22,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,318
+P53,T2C3R2,2026-11-13,E06,39,28.21,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,319
+P54,T2C3R2,2026-10-19,E01,14,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,320
+P54,T2C3R2,2026-10-24,E02,19,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,321
+P54,T2C3R2,2026-10-29,E03,24,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,322
+P54,T2C3R2,2026-11-03,E04,29,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,323
+P54,T2C3R2,2026-11-08,E05,34,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,324
+P54,T2C3R2,2026-11-13,E06,39,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,325
+P55,T2C3R3,2026-10-19,E01,14,5.1,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,326
+P55,T2C3R3,2026-10-24,E02,19,14.11,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,327
+P55,T2C3R3,2026-10-29,E03,24,24.6,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,328
+P55,T2C3R3,2026-11-03,E04,29,26,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,329
+P55,T2C3R3,2026-11-08,E05,34,29.22,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,330
+P55,T2C3R3,2026-11-13,E06,39,35.12,9,registrado,NA,bases_de_datos_03.xlsx,inst_002,331
+P56,T2C3R3,2026-10-19,E01,14,8.3,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,332
+P56,T2C3R3,2026-10-24,E02,19,14.23,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,333
+P56,T2C3R3,2026-10-29,E03,24,20.2,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,334
+P56,T2C3R3,2026-11-03,E04,29,26.21,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,335
+P56,T2C3R3,2026-11-08,E05,34,30.12,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,336
+P56,T2C3R3,2026-11-13,E06,39,37.12,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,337
+P57,T2C3R3,2026-10-19,E01,14,10.22,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,338
+P57,T2C3R3,2026-10-24,E02,19,13.6,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,339
+P57,T2C3R3,2026-10-29,E03,24,16.21,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,340
+P57,T2C3R3,2026-11-03,E04,29,18.56,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,341
+P57,T2C3R3,2026-11-08,E05,34,25.12,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,342
+P57,T2C3R3,2026-11-13,E06,39,30.15,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,343
+P58,T3C1R1,2026-10-19,E01,14,21.83,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,344
+P58,T3C1R1,2026-10-24,E02,19,24.16,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,345
+P58,T3C1R1,2026-10-29,E03,24,27.76,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,346
+P58,T3C1R1,2026-11-03,E04,29,31,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,347
+P58,T3C1R1,2026-11-08,E05,34,34.23,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,348
+P58,T3C1R1,2026-11-13,E06,39,36.28,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,349
+P59,T3C1R1,2026-10-19,E01,14,8.71,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,350
+P59,T3C1R1,2026-10-24,E02,19,12.6,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,351
+P59,T3C1R1,2026-10-29,E03,24,14.53,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,352
+P59,T3C1R1,2026-11-03,E04,29,17.83,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,353
+P59,T3C1R1,2026-11-08,E05,34,20.12,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,354
+P59,T3C1R1,2026-11-13,E06,39,24.28,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,355
+P60,T3C1R1,2026-10-19,E01,14,7.51,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,356
+P60,T3C1R1,2026-10-24,E02,19,10.57,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,357
+P60,T3C1R1,2026-10-29,E03,24,15.09,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,358
+P60,T3C1R1,2026-11-03,E04,29,17.4,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,359
+P60,T3C1R1,2026-11-08,E05,34,20.82,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,360
+P60,T3C1R1,2026-11-13,E06,39,23.17,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,361
+P61,T3C1R2,2026-10-19,E01,14,25.2,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,362
+P61,T3C1R2,2026-10-24,E02,19,27.1,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,363
+P61,T3C1R2,2026-10-29,E03,24,30,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,364
+P61,T3C1R2,2026-11-03,E04,29,32.7,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,365
+P61,T3C1R2,2026-11-08,E05,34,34.12,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,366
+P61,T3C1R2,2026-11-13,E06,39,36.1,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,367
+P62,T3C1R2,2026-10-19,E01,14,14.13,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,368
+P62,T3C1R2,2026-10-24,E02,19,18.82,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,369
+P62,T3C1R2,2026-10-29,E03,24,24.65,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,370
+P62,T3C1R2,2026-11-03,E04,29,26,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,371
+P62,T3C1R2,2026-11-08,E05,34,24.21,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,372
+P62,T3C1R2,2026-11-13,E06,39,27.12,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,373
+P63,T3C1R2,2026-10-19,E01,14,23.22,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,374
+P63,T3C1R2,2026-10-24,E02,19,25.8,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,375
+P63,T3C1R2,2026-10-29,E03,24,27.61,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,376
+P63,T3C1R2,2026-11-03,E04,29,29.21,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,377
+P63,T3C1R2,2026-11-08,E05,34,31.28,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,378
+P63,T3C1R2,2026-11-13,E06,39,33.12,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,379
+P64,T3C1R3,2026-10-19,E01,14,33.84,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,380
+P64,T3C1R3,2026-10-24,E02,19,38,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,381
+P64,T3C1R3,2026-10-29,E03,24,40,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,382
+P64,T3C1R3,2026-11-03,E04,29,43.69,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,383
+P64,T3C1R3,2026-11-08,E05,34,45.21,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,384
+P64,T3C1R3,2026-11-13,E06,39,47.12,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,385
+P65,T3C1R3,2026-10-19,E01,14,21.67,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,386
+P65,T3C1R3,2026-10-24,E02,19,25,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,387
+P65,T3C1R3,2026-10-29,E03,24,27.03,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,388
+P65,T3C1R3,2026-11-03,E04,29,30.71,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,389
+P65,T3C1R3,2026-11-08,E05,34,32.81,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,390
+P65,T3C1R3,2026-11-13,E06,39,35.12,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,391
+P66,T3C1R3,2026-10-19,E01,14,23.1,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,392
+P66,T3C1R3,2026-10-24,E02,19,28.42,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,393
+P66,T3C1R3,2026-10-29,E03,24,29,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,394
+P66,T3C1R3,2026-11-03,E04,29,34.52,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,395
+P66,T3C1R3,2026-11-08,E05,34,37.21,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,396
+P66,T3C1R3,2026-11-13,E06,39,39.1,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,397
+P67,T3C2R1,2026-10-19,E01,14,13.42,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,398
+P67,T3C2R1,2026-10-24,E02,19,15.52,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,399
+P67,T3C2R1,2026-10-29,E03,24,17.62,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,400
+P67,T3C2R1,2026-11-03,E04,29,19.72,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,401
+P67,T3C2R1,2026-11-08,E05,34,21.82,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,402
+P67,T3C2R1,2026-11-13,E06,39,23.92,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,403
+P68,T3C2R1,2026-10-19,E01,14,14.67,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,404
+P68,T3C2R1,2026-10-24,E02,19,16.12,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,405
+P68,T3C2R1,2026-10-29,E03,24,19.4,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,406
+P68,T3C2R1,2026-11-03,E04,29,21.46,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,407
+P68,T3C2R1,2026-11-08,E05,34,23.82,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,408
+P68,T3C2R1,2026-11-13,E06,39,26.19,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,409
+P69,T3C2R1,2026-10-19,E01,14,15,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,410
+P69,T3C2R1,2026-10-24,E02,19,17.32,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,411
+P69,T3C2R1,2026-10-29,E03,24,19.35,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,412
+P69,T3C2R1,2026-11-03,E04,29,21.5733333333333,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,413
+P69,T3C2R1,2026-11-08,E05,34,23.74,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,414
+P69,T3C2R1,2026-11-13,E06,39,25.92,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,415
+P70,T3C2R2,2026-10-19,E01,14,13.42,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,416
+P70,T3C2R2,2026-10-24,E02,19,16.22,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,417
+P70,T3C2R2,2026-10-29,E03,24,19,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,418
+P70,T3C2R2,2026-11-03,E04,29,21.79,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,419
+P70,T3C2R2,2026-11-08,E05,34,24.58,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,420
+P70,T3C2R2,2026-11-13,E06,39,27.3733333333333,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,421
+P71,T3C2R2,2026-10-19,E01,14,15.32,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,422
+P71,T3C2R2,2026-10-24,E02,19,18.24,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,423
+P71,T3C2R2,2026-10-29,E03,24,21,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,424
+P71,T3C2R2,2026-11-03,E04,29,23.86,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,425
+P71,T3C2R2,2026-11-08,E05,34,26.7,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,426
+P71,T3C2R2,2026-11-13,E06,39,29.5466666666667,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,427
+P72,T3C2R2,2026-10-19,E01,14,13.21,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,428
+P72,T3C2R2,2026-10-24,E02,19,16.22,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,429
+P72,T3C2R2,2026-10-29,E03,24,20,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,430
+P72,T3C2R2,2026-11-03,E04,29,23.26,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,431
+P72,T3C2R2,2026-11-08,E05,34,26.66,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,432
+P72,T3C2R2,2026-11-13,E06,39,30.0566666666667,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,433
+P73,T3C2R3,2026-10-19,E01,14,14.2,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,434
+P73,T3C2R3,2026-10-24,E02,19,17.23,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,435
+P73,T3C2R3,2026-10-29,E03,24,20.32,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,436
+P73,T3C2R3,2026-11-03,E04,29,23.37,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,437
+P73,T3C2R3,2026-11-08,E05,34,26.43,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,438
+P73,T3C2R3,2026-11-13,E06,39,29.49,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,439
+P74,T3C2R3,2026-10-19,E01,14,14.32,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,440
+P74,T3C2R3,2026-10-24,E02,19,16.23,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,441
+P74,T3C2R3,2026-10-29,E03,24,20.1,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,442
+P74,T3C2R3,2026-11-03,E04,29,22.66,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,443
+P74,T3C2R3,2026-11-08,E05,34,25.55,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,444
+P74,T3C2R3,2026-11-13,E06,39,28.4433333333333,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,445
+P75,T3C2R3,2026-10-19,E01,14,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,446
+P75,T3C2R3,2026-10-24,E02,19,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,447
+P75,T3C2R3,2026-10-29,E03,24,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,448
+P75,T3C2R3,2026-11-03,E04,29,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,449
+P75,T3C2R3,2026-11-08,E05,34,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,450
+P75,T3C2R3,2026-11-13,E06,39,0,0,no_germinada,Ceros registrados; germinación negativa en la ficha,bases_de_datos_03.xlsx,inst_002,451
+P76,T3C3R1,2026-10-19,E01,14,20.12,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,452
+P76,T3C3R1,2026-10-24,E02,19,25.6,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,453
+P76,T3C3R1,2026-10-29,E03,24,27.85,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,454
+P76,T3C3R1,2026-11-03,E04,29,29.79,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,455
+P76,T3C3R1,2026-11-08,E05,34,32.12,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,456
+P76,T3C3R1,2026-11-13,E06,39,35,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,457
+P77,T3C3R1,2026-10-19,E01,14,10,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,458
+P77,T3C3R1,2026-10-24,E02,19,12.29,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,459
+P77,T3C3R1,2026-10-29,E03,24,15,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,460
+P77,T3C3R1,2026-11-03,E04,29,20.12,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,461
+P77,T3C3R1,2026-11-08,E05,34,21.24,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,462
+P77,T3C3R1,2026-11-13,E06,39,22.12,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,463
+P78,T3C3R1,2026-10-19,E01,14,23.66,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,464
+P78,T3C3R1,2026-10-24,E02,19,26,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,465
+P78,T3C3R1,2026-10-29,E03,24,27.2,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,466
+P78,T3C3R1,2026-11-03,E04,29,28.43,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,467
+P78,T3C3R1,2026-11-08,E05,34,29.12,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,468
+P78,T3C3R1,2026-11-13,E06,39,30,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,469
+P79,T3C3R2,2026-10-19,E01,14,24.1,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,470
+P79,T3C3R2,2026-10-24,E02,19,26.42,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,471
+P79,T3C3R2,2026-10-29,E03,24,27,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,472
+P79,T3C3R2,2026-11-03,E04,29,28,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,473
+P79,T3C3R2,2026-11-08,E05,34,29,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,474
+P79,T3C3R2,2026-11-13,E06,39,30,8,registrado,NA,bases_de_datos_03.xlsx,inst_002,475
+P80,T3C3R2,2026-10-19,E01,14,10.32,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,476
+P80,T3C3R2,2026-10-24,E02,19,20.2,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,477
+P80,T3C3R2,2026-10-29,E03,24,23.84,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,478
+P80,T3C3R2,2026-11-03,E04,29,26.43,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,479
+P80,T3C3R2,2026-11-08,E05,34,27.1,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,480
+P80,T3C3R2,2026-11-13,E06,39,28,7,registrado,NA,bases_de_datos_03.xlsx,inst_002,481
+P81,T3C3R2,2026-10-19,E01,14,7.67,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,482
+P81,T3C3R2,2026-10-24,E02,19,10,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,483
+P81,T3C3R2,2026-10-29,E03,24,16.1,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,484
+P81,T3C3R2,2026-11-03,E04,29,18.2,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,485
+P81,T3C3R2,2026-11-08,E05,34,21.23,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,486
+P81,T3C3R2,2026-11-13,E06,39,23.51,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,487
+P82,T3C3R3,2026-10-19,E01,14,6.1,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,488
+P82,T3C3R3,2026-10-24,E02,19,12.34,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,489
+P82,T3C3R3,2026-10-29,E03,24,15,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,490
+P82,T3C3R3,2026-11-03,E04,29,16.2,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,491
+P82,T3C3R3,2026-11-08,E05,34,17.22,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,492
+P82,T3C3R3,2026-11-13,E06,39,20.12,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,493
+P83,T3C3R3,2026-10-19,E01,14,10,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,494
+P83,T3C3R3,2026-10-24,E02,19,10.2,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,495
+P83,T3C3R3,2026-10-29,E03,24,12.1,3,registrado,NA,bases_de_datos_03.xlsx,inst_002,496
+P83,T3C3R3,2026-11-03,E04,29,13.34,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,497
+P83,T3C3R3,2026-11-08,E05,34,15.21,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,498
+P83,T3C3R3,2026-11-13,E06,39,17.21,5,registrado,NA,bases_de_datos_03.xlsx,inst_002,499
+P84,T3C3R3,2026-10-19,E01,14,10,2,registrado,NA,bases_de_datos_03.xlsx,inst_002,500
+P84,T3C3R3,2026-10-24,E02,19,11.07,4,registrado,NA,bases_de_datos_03.xlsx,inst_002,501
+P84,T3C3R3,2026-10-29,E03,24,18,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,502
+P84,T3C3R3,2026-11-03,E04,29,20.2,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,503
+P84,T3C3R3,2026-11-08,E05,34,22.12,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,504
+P84,T3C3R3,2026-11-13,E06,39,24.51,6,registrado,NA,bases_de_datos_03.xlsx,inst_002,505

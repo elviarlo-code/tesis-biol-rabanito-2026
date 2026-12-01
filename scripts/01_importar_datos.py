@@ -16,8 +16,10 @@ IDENTIDAD = {
     "concentracion_original": ("concentracion", "conc"),
     "repeticion_original": ("repeticion", "rep"),
     "codigo_original": ("plantas", "planta", "id planta"),
+    "codigo_biol_original": ("biol",),
     "codigo_excel": ("codio", "codigo"),
 }
+GERMINACION = {**IDENTIDAD, "germinacion_original": ("germinacion",)}
 CRECIMIENTO = {
     **IDENTIDAD,
     "muestra": ("muestra",),
@@ -37,12 +39,14 @@ COSECHA = {
 }
 CLAVES = ("tratamiento_original", "concentracion_original", "repeticion_original", "codigo_original")
 CORREGIBLES = {
-    "crecimiento": (set(CRECIMIENTO) - {"codigo_excel"}),
-    "cosecha": (set(COSECHA) - {"codigo_excel"}),
+    clase: set(columnas) - {"codigo_excel"}
+    for clase, columnas in (("germinacion", GERMINACION), ("crecimiento", CRECIMIENTO), ("cosecha", COSECHA))
 }
+CODIGOS_ORIGINALES = "tratamiento_original codigo_biol_original concentracion_original repeticion_original codigo_original codigo_excel"
 INTERIM = {
-    "crecimiento": ESQUEMAS["06_crecimiento"] + " tratamiento_original concentracion_original repeticion_original codigo_original codigo_excel tipo_biol_original muestra",
-    "cosecha": ESQUEMAS["07_cosecha"] + " tratamiento_original concentracion_original repeticion_original codigo_original codigo_excel",
+    "germinacion": f"id_planta id_ue germinada germinacion_original {FUENTE} {CODIGOS_ORIGINALES}",
+    "crecimiento": f"{ESQUEMAS['06_crecimiento']} {CODIGOS_ORIGINALES} tipo_biol_original muestra",
+    "cosecha": f"{ESQUEMAS['07_cosecha']} {CODIGOS_ORIGINALES}",
 }
 
 
@@ -92,12 +96,16 @@ def columnas_de_ficha(hoja, cache, archivo, aliases, obligatorios):
     return filas, auditoria, formulas
 
 
-def importar_catalogo(hoja, archivo, incidencias):
+def importar_catalogo(hoja, archivo, incidencias, es_factorial):
     catalogo = []
-    # La hoja «datos» es una matriz sin encabezados: A:B frutas, D:E dosis y G:H testigo.
-    for fila in hoja.iter_rows(min_col=1, max_col=8):
-        for i, clase in ((0, "tratamiento"), (3, "concentracion"), (6, "concentracion")):
-            clave, valor = fila[i:i + 2]
+    if es_factorial:
+        pares = ((1, 0, "biol"), (2, 3, "concentracion"), (4, 5, "combinacion"))
+    else:
+        # Formato original sin encabezados.
+        pares = ((0, 1, "tratamiento"), (3, 4, "concentracion"), (6, 7, "concentracion"))
+    for fila in hoja.iter_rows(min_row=2 if es_factorial else 1, min_col=1, max_col=8):
+        for indice_clave, indice_valor, clase in pares:
+            clave, valor = fila[indice_clave], fila[indice_valor]
             if clave.value is None and valor.value is None:
                 continue
             registro = {
@@ -163,7 +171,12 @@ def normalizar_fila(fila, clase, config, incidencias):
         codigo_previo = texto(fila["codigo_excel"]).upper()
     else:
         codigo_previo = ""
-    tratamiento, dosis, repeticion, planta = (texto(fila.get(k)).upper() for k in CLAVES)
+    tratamiento_excel, dosis, repeticion, planta = (texto(fila.get(k)).upper() for k in CLAVES)
+    codigo_biol = tratamiento_excel
+    tratamiento = tratamiento_excel
+    if "codigo_biol_original" in fila:
+        codigo_biol = texto(fila["codigo_biol_original"]).upper()
+        tratamiento = config["codigos_biol_excel"].get(codigo_biol, "")
     if repeticion.isdecimal():
         repeticion = f"R{repeticion}"
     id_ue = f"{tratamiento}{dosis}{repeticion}" if (
@@ -176,11 +189,20 @@ def normalizar_fila(fila, clase, config, incidencias):
     if id_ue is None or id_planta is None:
         incidencias.agregar("IDENTIDAD_INVALIDA", "alta", "Identificación incompleta o inválida.",
                            "Revisar los cuatro campos de identificación en la ficha.", fila)
-    compuesto = f"{id_ue}{id_planta}" if id_ue and id_planta else None
+    compuesto = f"{codigo_biol}{dosis}{repeticion}{id_planta}" if id_ue and id_planta else None
     if codigo_previo and compuesto and compuesto != codigo_previo:
         incidencias.agregar("CODIGO_COMPUESTO", "alta", "El código escrito difiere de sus campos.",
                            "Contrastar el código escrito con el registro de la unidad.", fila)
     fila["codigo_excel"] = compuesto
+    if clase == "germinacion":
+        original = normalizar(fila.get("germinacion_original"))
+        fila["germinada"] = {"si": True, "no": False}.get(original)
+        if fila["germinada"] is None:
+            incidencias.agregar("GERMINACION_SIN_ESTADO_VALIDO", "media",
+                               f"{id_planta}: germinación ausente o distinta de sí/no.",
+                               "Revisar la anotación de germinación de la planta.", fila)
+        return
+
     es_crecimiento = clase == "crecimiento"
     campo_fecha = "fecha" if es_crecimiento else "fecha_cosecha"
     valor = fila.get(campo_fecha)
@@ -213,14 +235,23 @@ def importar(config, archivo, contenido, raw, destino, incidencias):
         cache = load_workbook(BytesIO(contenido), data_only=True)
         try:
             hojas = config["hojas"]
-            if faltan := set(hojas.values()) - set(libro.sheetnames):
+            if hojas["catalogo"] not in libro:
+                raise ValueError(f"Falta la hoja {hojas['catalogo']} en {archivo}")
+            hoja_catalogo = libro[hojas["catalogo"]]
+            es_factorial = normalizar(hoja_catalogo["E1"].value) == "tratamientos axb"
+            hoja_cosecha = hojas["cosecha_revisada"] if hojas["cosecha_revisada"] in libro else hojas["cosecha"]
+            planes = [
+                ("crecimiento", hojas["crecimiento"], CRECIMIENTO, (*MEDIDAS_CRECIMIENTO, "fecha")),
+                ("cosecha", hoja_cosecha, COSECHA, MEDIDAS_COSECHA[:3]),
+            ]
+            if es_factorial or hojas["germinacion"] in libro:
+                planes.insert(0, ("germinacion", hojas["germinacion"], GERMINACION, ("germinacion_original",)))
+            if faltan := {hoja for _, hoja, _, _ in planes} - set(libro.sheetnames):
                 raise ValueError(f"Faltan hojas en {archivo}: {sorted(faltan)}")
-            catalogo = importar_catalogo(libro[hojas["catalogo"]], archivo, incidencias)
-            for clase, aliases, obligatorios in (
-                ("crecimiento", CRECIMIENTO, (*MEDIDAS_CRECIMIENTO, "fecha")),
-                ("cosecha", COSECHA, MEDIDAS_COSECHA[:3]),
-            ):
-                hoja = hojas[clase]
+            catalogo = importar_catalogo(hoja_catalogo, archivo, incidencias, es_factorial)
+            for clase, hoja, aliases, obligatorios in planes:
+                if es_factorial:
+                    obligatorios = (*obligatorios, "codigo_biol_original")
                 registros, originales, expresiones = columnas_de_ficha(
                     libro[hoja], cache[hoja], archivo, aliases, obligatorios
                 )
@@ -261,6 +292,8 @@ def importar(config, archivo, contenido, raw, destino, incidencias):
         for fila in filas:
             normalizar_fila(fila, clase, config, incidencias)
         escribir_csv(destino / f"{clase}_importado.csv", INTERIM[clase], filas)
+    if "germinacion" not in fichas:
+        (destino / "germinacion_importado.csv").unlink(missing_ok=True)
     escribir_csv(destino / "catalogo_excel.csv", f"{FUENTE} clase codigo valor codigo_original valor_original", catalogo)
     escribir_csv(destino / "registros_originales.csv", f"{FUENTE} valores_originales_json", auditoria)
     escribir_csv(destino / "formulas_excel.csv", f"{FUENTE} campo celda formula valor_cache accion", formulas)

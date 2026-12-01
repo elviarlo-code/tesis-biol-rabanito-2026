@@ -1,6 +1,6 @@
 {
-  "version_excel_predeterminada": "01",
-  "hojas": {"catalogo": "datos", "crecimiento": "inst_002", "cosecha": "inst _003"},
+  "version_excel_predeterminada": "03",
+  "hojas": {"catalogo": "datos", "germinacion": "inst_001", "crecimiento": "inst_002", "cosecha": "inst _003", "cosecha_revisada": "inst _003_rev"},
   "fecha_siembra": "2026-10-05",
   "primera_aplicacion_biol": "2026-10-19",
   "estado_primera_aplicacion_biol": "confirmada por el investigador",
@@ -13,6 +13,7 @@
   "lotes_biol_por_tipo": 1,
   "estado_orden_e01_y_primera_aplicacion": "pendiente de confirmación",
   "tipos_biol": {"T0": "testigo", "T1": "piña", "T2": "plátano", "T3": "papaya"},
+  "codigos_biol_excel": {"P0": "T0", "PI": "T1", "PL": "T2", "PA": "T3"},
   "dosis_ml_l": {"C0": 0, "C1": 50, "C2": 100, "C3": 150},
   "repeticiones_factorial": 3,
   "repeticiones_testigo": 1,
@@ -26,5 +27,5 @@
     "2026-11-08": "E05",
     "2026-11-13": "E06"
   },
-  "rangos_preliminares_crecimiento": [[402, 455], [456, 509], [566, 619]]
+  "rangos_preliminares_crecimiento": {"bases_de_datos_01.xlsx": [[402, 455], [456, 509], [566, 619]]}
 }

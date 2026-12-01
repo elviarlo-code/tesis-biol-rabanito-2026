@@ -7,7 +7,7 @@ on:
         description: 'Versión del Excel de evaluaciones (data/input/bases_de_datos_NN.xlsx)'
         required: true
         type: choice
-        default: '01'
+        default: '03'
         options:
           - '01'
           - '02'

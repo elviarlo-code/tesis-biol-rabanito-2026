@@ -2,7 +2,7 @@
 
 Se cotejaron el proyecto de investigación, el informe de tesis y las tres pestañas del Excel. Los originales se conservaron en `data/raw/`. La versión `data/input/bases_de_datos_01.xlsx` conserva todas las celdas, las fórmulas y la caché del original, con los metadatos de autor, ruta local e impresora retirados. Los CSV de residuos y elaboración se transcribieron de la metodología y sus tablas. Los 42 valores de composición coinciden con los certificados del INIA emitidos el 22 de octubre de 2026 (páginas 54 a 56 del informe, en el orden plátano, piña y papaya).
 
-## Revisión del Excel suministrado
+## Revisión inicial de la versión 01
 
 | Observación | Resultado del cotejo |
 |---|---|
@@ -23,12 +23,31 @@ El investigador confirmó la siembra del 5 de octubre de 2026, la primera aplica
 
 El calendario teórico abarca los seis lunes hasta la cosecha. La confirmación de la fecha de inicio se registra a nivel del experimento. La confirmación de aplicaciones individuales requiere evidencia por unidad y fecha, con revisión específica para el 23 de noviembre.
 
+## Revisión de la versión 03
+
+El Excel entregado contiene cuatro hojas. `datos` es el catálogo. `inst_001`, `inst_002` e `inst _003_rev` contienen las fichas de germinación, crecimiento y cosecha. La copia versionada conserva las celdas, fórmulas y caché del adjunto. Se retiraron los metadatos de autor, ruta local e impresora. El Excel original se conserva en `data/raw/`.
+
+- **Germinación.** 75 de 84 plantas germinaron. Las nueve restantes figuran como «no» en `inst_001`, como «No germino» en cosecha y con ceros en ambas variables de crecimiento y las cuatro de cosecha. Se conservan esos ceros tal como están registrados y se identifica su origen. P27, P36, P45 y P75 quedan concordantes entre fichas en esta versión.
+- **Crecimiento.** Las 504 combinaciones planta–fecha son únicas y ambas variables están completas. En 450 filas las dos medidas son positivas y en 54 ambas son cero con germinación negativa. P3 sigue figurando como testigo, con la etiqueta «PIÑA» en las filas 18 y 19 de `inst_002`.
+- **Cosecha.** Las 84 filas contienen valores para diámetro y longitud de raíz, diámetro del bulbo y peso fresco del bulbo. El peso fresco tiene 75 valores positivos y nueve ceros asociados con plantas que no germinaron. Sigue registrada una sola unidad testigo.
+
+Los factores de biol y concentración y la repetición por planta coinciden en las tres fichas. Estos campos se usan para construir el identificador normalizado de unidad. El código original de tratamiento se conserva en la base de unidades. Se documentan seis discrepancias que deben cotejarse con el registro original de asignación:
+
+| Tratamiento | Combinación en `datos` | Combinación en las tres fichas |
+|---|---|---|
+| T2 | Piña 100 ml/L | Plátano 50 ml/L |
+| T3 | Piña 150 ml/L | Papaya 50 ml/L |
+| T4 | Plátano 50 ml/L | Piña 100 ml/L |
+| T6 | Plátano 150 ml/L | Papaya 100 ml/L |
+| T7 | Papaya 50 ml/L | Piña 150 ml/L |
+| T8 | Papaya 100 ml/L | Plátano 150 ml/L |
+
 ## Confirmaciones pendientes
 
 1. Orden de E01 respecto de la primera aplicación, aplicaciones efectivamente realizadas por unidad y confirmación específica del 23 de noviembre.
 2. Correspondencia entre macetas, unidades, repeticiones y plantas. Confirmar la unidad independiente y revisar la comparación con el testigo.
-3. Resolver P3, P27, P36, P45 y P75, y aclarar el significado de los ceros de P9 y las razones de los faltantes. Registrar cambios autorizados en `correcciones.csv`.
-4. Recuperar los pesos frescos del bulbo, si se midieron, con sus unidades y procedencia.
+3. Confirmar los seis códigos de tratamiento discrepantes y la etiqueta de P3. Registrar los cambios autorizados en `correcciones.csv`.
+4. Definir el tratamiento analítico de los ceros de las plantas que no germinaron al estimar rendimiento y tamaño de bulbo.
 5. Solicitar al laboratorio la denominación e interpretación de «Cec», la base seca o húmeda de los nutrientes, la densidad y el método analítico. Los certificados consignan «Cec (milimhos/cm)» y rotulan C/N con «(%)». Se conservaron los valores numéricos tal como aparecen y queda pendiente aclarar esa rotulación. La caracterización mantiene nutrientes como porcentajes.
 6. Confirmar las categorías ambiguas de residuos, en particular «verde, pintón o maduro» para plátano, y documentar cualquier precisión.
 

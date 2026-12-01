@@ -1,6 +1,6 @@
 # Plan estadístico para fases posteriores
 
-La respuesta principal propuesta es el peso fresco del bulbo en gramos. Si se confirma la correspondencia experimental, se estimará también el rendimiento total por maceta y se definirá cómo incorporar pérdidas de plantas documentadas. Con las fichas disponibles el peso fresco está pendiente de registro.
+La respuesta principal propuesta es el peso fresco del bulbo en gramos. Si se confirma la correspondencia experimental, se estimará también el rendimiento total por maceta y se definirá cómo incorporar pérdidas de plantas documentadas. La versión 03 registra el peso fresco para las 84 plantas, con 75 valores positivos y nueve ceros asociados con falta de germinación. Para el rendimiento por maceta se documentará cómo se incorporan esas pérdidas. Para el peso individual del bulbo se definirá la población de análisis de acuerdo con la pregunta de investigación.
 
 | Método | Uso previsto y condición de aplicación |
 |---|---|
@@ -18,4 +18,4 @@ La respuesta principal propuesta es el peso fresco del bulbo en gramos. Si se co
 | Incremento respecto al testigo | Estimar la diferencia absoluta y, con denominador válido y positivo, el incremento porcentual del rendimiento frente al testigo. Verificar la incertidumbre de esa comparación. |
 | Intervalos y magnitud de efectos | Reportar diferencias en unidades originales, intervalos de confianza y tamaños de efecto junto con la incertidumbre. |
 
-Las plantas dentro de una maceta son submuestras según la estructura provisional. La caracterización química conserva un lote por fruta y se limita a resultados descriptivos. Los métodos inferenciales quedan para una fase posterior, previa aprobación del investigador.
+Las plantas dentro de una maceta son submuestras según la estructura provisional. La caracterización química conserva un lote por fruta y se limita a resultados descriptivos. El ANOVA factorial y Tukey están pendientes. Su ejecución requiere confirmar los seis códigos en conflicto entre catálogo y fichas, así como la correspondencia entre macetas y repeticiones. El testigo adicional tiene una unidad registrada y se mantiene fuera del arreglo factorial. Los métodos inferenciales quedan para una fase posterior, previa aprobación del investigador.

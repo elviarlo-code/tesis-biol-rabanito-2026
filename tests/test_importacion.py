@@ -14,6 +14,7 @@ from scripts.comun import CORRECCION, configuracion, escribir_csv, leer_csv
 @pytest.fixture
 def entrada_sintetica(tmp_path):
     config = configuracion()
+    config["version_excel_predeterminada"] = "01"
     nombres = config["hojas"]
     raw = tmp_path / "entrada_sintetica"
     raw.mkdir()
@@ -133,3 +134,56 @@ def test_conserva_y_senala_fecha_individual_en_conflicto(entrada_sintetica, tmp_
     assert {"FECHA_COSECHA_DIFIERE_CONFIRMADA", "POSTERIOR_COSECHA_EN_FICHA"} <= {
         r["codigo"] for r in incidencias
     }
+
+
+def test_importa_germinacion_y_conserva_codigos_discrepantes(tmp_path):
+    config = configuracion()
+    hojas = config["hojas"]
+    entrada = tmp_path / "entrada_sintetica"
+    entrada.mkdir()
+    libro = Workbook()
+    datos = libro.active
+    datos.title = hojas["catalogo"]
+    datos.append(["Factor_(a)", "Factor_(a)", "Factor b", "Factor b_ml", "Tratamientos_axb", "Combinación"])
+    datos.append(["Testigo", "p0", "c0", 0, "T0", "p0c0"])
+    datos.append(["Piña", "pi", "c1", 50, "T1", "pic1"])
+    datos.append(["Plátano", "pl", "c2", 100, "T2", "pic2"])
+    datos.append(["Papaya", "pa", "c3", 150, "T3", "pic3"])
+    for tratamiento, combinacion in enumerate(("plc1", "plc2", "plc3", "pac1", "pac2", "pac3"), 4):
+        datos.append([None, None, None, None, f"T{tratamiento}", combinacion])
+
+    germinacion = libro.create_sheet(hojas["germinacion"])
+    germinacion.append(["id", "trat", "biol", "conc", "repeticion", "planta", "codigo", "Germinación"])
+    crecimiento = libro.create_sheet(hojas["crecimiento"])
+    crecimiento.append(["Tratamiento", "biol", "concentracion", "Repetición", "Muestra", "Plantas",
+                        "codigo", "Altura de planta\n(mm)", "Número de hojas", "Semana", "Tipo de Biol"])
+    cosecha = libro.create_sheet(hojas["cosecha_revisada"])
+    cosecha.append(["id", "trat", "biol", "conc", "repeticion", "planta", "codigo",
+                    "dia_raiz_mm", "alt_raiz_mm", "dia_bulb_mm", "peso_bulbo", "observación"])
+    for n, planta, germino, altura, hojas_n, peso in (
+        (4, "p4", "Sí", 17.5, 3, 23.5), (5, "p5", "no", 0, 0, 0), (6, "p6", "no", 11, 2, 0),
+    ):
+        identidad = ["T4", "pi", "C2", "R1", planta]
+        codigo = f"pic2r1{planta}"
+        germinacion.append([n, *identidad, codigo, germino])
+        crecimiento.append([*identidad[:4], "m1", planta, codigo, altura, hojas_n, "2026-10-19", "piña"])
+        cosecha.append([n, *identidad, codigo, 2 if peso else 0, 40 if peso else 0, 1 if peso else 0, peso])
+    libro.save(seleccionar_excel(entrada, "03"))
+    libro.close()
+
+    bases, incidencias = ejecutar(entrada, tmp_path, "validacion", config, version="03")
+    assert {(u["id_ue"], u["tratamiento_excel"]) for u in bases["04_unidades_experimentales"]} == {("T1C2R1", "T4")}
+    plantas = bases["05_plantas"]
+    assert [p["germinada"] for p in plantas] == [True, False, False]
+    assert [p["fila_origen"] for p in plantas] == [2, 3, 4]
+    assert {p["hoja_origen"] for p in plantas} == {hojas["germinacion"]}
+    assert [r["estado_registro"] for r in bases["06_crecimiento"]] == [
+        "registrado", "no_germinada", "pendiente_revision",
+    ]
+    assert [r["peso_fresco_bulbo_g"] for r in bases["07_cosecha"]] == [23.5, 0, 0]
+    assert {r["hoja_origen"] for r in bases["07_cosecha"]} == {hojas["cosecha_revisada"]}
+    assert [r["fila"] for r in incidencias if r["codigo"] == "NO_GERMINADA_CON_REGISTRO"] == [4]
+    cruces = [r for r in incidencias if r["codigo"] == "CATALOGO_TRATAMIENTO_DIFIERE_FICHAS"]
+    assert len(cruces) == 1 and "T4: catálogo plc1, fichas PIC2" in cruces[0]["descripcion"]
+    resumen = leer_csv(tmp_path / "outputs/reports/resumen_disponibilidad.csv")
+    assert any(r["base"] == "germinacion" and r["tratamiento"] == "NA" and r["observados"] == "3" for r in resumen)
