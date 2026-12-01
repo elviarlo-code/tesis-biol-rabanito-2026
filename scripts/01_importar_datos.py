@@ -34,7 +34,7 @@ COSECHA = {
     "diametro_raiz_mm": ("dia raiz mm", "diametro raiz mm"),
     "longitud_raiz_mm": ("alt raiz mm", "longitud raiz mm"),
     "diametro_bulbo_mm": ("dia bulb mm", "diametro bulbo mm"),
-    "peso_fresco_bulbo_g": ("peso bulbo", "peso fresco bulbo g"),
+    "peso_fresco_bulbo_g": ("peso bulbo", "peso bulbo g", "peso bulbo gr", "peso fresco bulbo g"),
     "observaciones": ("observacion", "observaciones"),
 }
 CLAVES = ("tratamiento_original", "concentracion_original", "repeticion_original", "codigo_original")
@@ -215,7 +215,8 @@ def normalizar_fila(fila, clase, config, incidencias):
     fila[campo_fecha] = fecha
     medidas = MEDIDAS_CRECIMIENTO if es_crecimiento else MEDIDAS_COSECHA
     for campo in medidas:
-        fila[campo] = numero(fila.get(campo), campo, fila, incidencias)
+        if campo in fila:
+            fila[campo] = numero(fila[campo], campo, fila, incidencias)
     if es_crecimiento:
         faltantes = sum(fila[campo] is None for campo in medidas)
         fila.update(evaluacion=config["evaluaciones"].get(fecha), dds=dds(fecha, config["fecha_siembra"]),
@@ -242,7 +243,7 @@ def importar(config, archivo, contenido, raw, destino, incidencias):
             hoja_cosecha = hojas["cosecha_revisada"] if hojas["cosecha_revisada"] in libro else hojas["cosecha"]
             planes = [
                 ("crecimiento", hojas["crecimiento"], CRECIMIENTO, (*MEDIDAS_CRECIMIENTO, "fecha")),
-                ("cosecha", hoja_cosecha, COSECHA, MEDIDAS_COSECHA[:3]),
+                ("cosecha", hoja_cosecha, COSECHA, ("diametro_raiz_mm", "longitud_raiz_mm")),
             ]
             if es_factorial or hojas["germinacion"] in libro:
                 planes.insert(0, ("germinacion", hojas["germinacion"], GERMINACION, ("germinacion_original",)))

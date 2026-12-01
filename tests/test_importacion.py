@@ -187,3 +187,23 @@ def test_importa_germinacion_y_conserva_codigos_discrepantes(tmp_path):
     assert len(cruces) == 1 and "T4: catálogo plc1, fichas PIC2" in cruces[0]["descripcion"]
     resumen = leer_csv(tmp_path / "outputs/reports/resumen_disponibilidad.csv")
     assert any(r["base"] == "germinacion" and r["tratamiento"] == "NA" and r["observados"] == "3" for r in resumen)
+
+
+def test_importa_peso_gr_sin_columna_de_diametro_de_bulbo(entrada_sintetica, tmp_path):
+    entrada, config = entrada_sintetica
+    ruta_anterior = seleccionar_excel(entrada, "01")
+    libro = load_workbook(ruta_anterior)
+    cosecha = libro[config["hojas"]["cosecha"]]
+    cosecha.delete_cols(9)
+    cosecha["I1"] = "peso_bulbo_gr"
+    cosecha["I2"] = 24.5
+    libro.save(seleccionar_excel(entrada, "04"))
+    libro.close()
+
+    bases, incidencias = ejecutar(entrada, tmp_path, "validacion", config, version="04")
+    assert bases["07_cosecha"][0]["peso_fresco_bulbo_g"] == 24.5
+    registro = leer_csv(tmp_path / "data/processed/07_cosecha.csv")[0]
+    assert registro["diametro_bulbo_mm"] == "NA"
+    assert not any("diametro_bulbo_mm" in r["descripcion"] for r in incidencias)
+    resumen = leer_csv(tmp_path / "outputs/reports/resumen_disponibilidad.csv")
+    assert "diametro_bulbo_mm" not in {r["variable"] for r in resumen}

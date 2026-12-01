@@ -173,7 +173,7 @@ def validar_cosecha(fila, config, incidencias):
         incidencias.agregar("FECHA_COSECHA_DIFIERE_CONFIRMADA", "alta",
                            f"{fila['id_planta']}: la fecha en ficha ({fecha}) difiere de la fecha global confirmada.",
                            "Confirmar si la planta fue cosechada en una fecha distinta.", fila)
-    faltan = [c for c in MEDIDAS_COSECHA if fila[c] is None]
+    faltan = [c for c in MEDIDAS_COSECHA if c in fila and fila[c] is None]
     if faltan:
         incidencias.agregar("MEDICION_FALTANTE", "media", f"{fila['id_planta']}: faltan {', '.join(faltan)}.",
                            "Recuperar los datos disponibles y registrar el motivo de la ausencia.", fila)
@@ -205,7 +205,7 @@ def validar_cruces(fichas, incidencias, fecha_cosecha_confirmada, germinacion=No
         crecimientos = [fila for clase, fila in registros if clase == "crecimiento"]
         medidas_crecimiento = [fila[c] for fila in crecimientos for c in MEDIDAS_CRECIMIENTO if fila[c] is not None]
         for fila in cosechas:
-            if medidas_crecimiento and not any(medidas_crecimiento) and any(fila[c] for c in MEDIDAS_COSECHA):
+            if medidas_crecimiento and not any(medidas_crecimiento) and any(fila.get(c) for c in MEDIDAS_COSECHA):
                 incidencias.agregar(
                     "COSECHA_CON_CRECIMIENTO_CERO", "alta",
                     f"{planta}: solo hay ceros en las mediciones de crecimiento y hay valores positivos de cosecha.",
@@ -256,8 +256,8 @@ def validar_medidas_sin_germinacion(registros, planta, ficha_germinacion, incide
         if clase == "germinacion":
             continue
         medidas = MEDIDAS_CRECIMIENTO if clase == "crecimiento" else MEDIDAS_COSECHA
-        valores = [fila[c] for c in medidas]
-        if ficha_germinacion and all(valor == 0 for valor in valores):
+        valores = [fila[c] for c in medidas if c in fila]
+        if ficha_germinacion and valores and all(valor == 0 for valor in valores):
             if clase == "crecimiento":
                 fila.update(estado_registro="no_germinada", motivo="Ceros registrados; germinación negativa en la ficha")
             continue
@@ -363,7 +363,8 @@ def generar_aplicaciones(config, unidades, raw):
 def disponibilidad(crecimiento, cosecha, config, unidades, germinacion=None):
     tratamientos = Counter(u["tratamiento"] for u in unidades.values())
     n_plantas = config["plantas_por_ue"]
-    conjuntos = [("crecimiento", crecimiento, MEDIDAS_CRECIMIENTO), ("cosecha", cosecha, MEDIDAS_COSECHA)]
+    medidas_cosecha = tuple(c for c in MEDIDAS_COSECHA if not cosecha or any(c in fila for fila in cosecha))
+    conjuntos = [("crecimiento", crecimiento, MEDIDAS_CRECIMIENTO), ("cosecha", cosecha, medidas_cosecha)]
     if germinacion is not None:
         conjuntos.insert(0, ("germinacion", germinacion, ("germinada",)))
     for base, conjunto, medidas in conjuntos:
@@ -377,7 +378,7 @@ def disponibilidad(crecimiento, cosecha, config, unidades, germinacion=None):
         for tratamiento, evaluacion, datos, teoricas in grupos:
             claves_en_calendario = sum(base != "crecimiento" or bool(r["evaluacion"]) for r in datos)
             for variable in medidas:
-                n = sum(r[variable] is not None for r in datos)
+                n = sum(r.get(variable) is not None for r in datos)
                 yield {
                     "base": base, "tratamiento": tratamiento, "evaluacion": evaluacion, "variable": variable,
                     "filas": len(datos), "observados": n, "faltantes": len(datos) - n,

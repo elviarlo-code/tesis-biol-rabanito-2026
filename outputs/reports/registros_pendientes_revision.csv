@@ -1,10 +1,4 @@
 id_incidencia,codigo,gravedad,archivo,hoja,fila,descripcion,accion_recomendada
-INC-0001,ETIQUETA_BIOL,alta,bases_de_datos_03.xlsx,inst_002,18,P3: tipo de biol «PIÑA» incompatible con T0C0R1.,Contrastar las fichas originales con el investigador y registrar cualquier corrección.
-INC-0002,ETIQUETA_BIOL,alta,bases_de_datos_03.xlsx,inst_002,19,P3: tipo de biol «PIÑA» incompatible con T0C0R1.,Contrastar las fichas originales con el investigador y registrar cualquier corrección.
-INC-0003,CATALOGO_TRATAMIENTO_DIFIERE_FICHAS,alta,bases_de_datos_03.xlsx,datos,4,"T2: catálogo pic2, fichas PLC1.",Confirmar la codificación con la asignación experimental original.
-INC-0004,CATALOGO_TRATAMIENTO_DIFIERE_FICHAS,alta,bases_de_datos_03.xlsx,datos,5,"T3: catálogo pic3, fichas PAC1.",Confirmar la codificación con la asignación experimental original.
-INC-0005,CATALOGO_TRATAMIENTO_DIFIERE_FICHAS,alta,bases_de_datos_03.xlsx,datos,6,"T4: catálogo plc1, fichas PIC2.",Confirmar la codificación con la asignación experimental original.
-INC-0006,CATALOGO_TRATAMIENTO_DIFIERE_FICHAS,alta,bases_de_datos_03.xlsx,datos,8,"T6: catálogo plc3, fichas PAC2.",Confirmar la codificación con la asignación experimental original.
-INC-0007,CATALOGO_TRATAMIENTO_DIFIERE_FICHAS,alta,bases_de_datos_03.xlsx,datos,9,"T7: catálogo pac1, fichas PIC3.",Confirmar la codificación con la asignación experimental original.
-INC-0008,CATALOGO_TRATAMIENTO_DIFIERE_FICHAS,alta,bases_de_datos_03.xlsx,datos,10,"T8: catálogo pac2, fichas PLC3.",Confirmar la codificación con la asignación experimental original.
-INC-0009,REPETICIONES_DESIGUALES,media,bases_de_datos_03.xlsx,inst_001,4,T0C0: 1 unidad(es) registrada(s).,Considerar la replicación del testigo al planificar las comparaciones.
+INC-0001,ETIQUETA_BIOL,alta,bases_de_datos_04.xlsx,inst_002,18,P3: tipo de biol «PIÑA» incompatible con T0C0R1.,Contrastar las fichas originales con el investigador y registrar cualquier corrección.
+INC-0002,ETIQUETA_BIOL,alta,bases_de_datos_04.xlsx,inst_002,19,P3: tipo de biol «PIÑA» incompatible con T0C0R1.,Contrastar las fichas originales con el investigador y registrar cualquier corrección.
+INC-0003,REPETICIONES_DESIGUALES,media,bases_de_datos_04.xlsx,inst_001,4,T0C0: 1 unidad(es) registrada(s).,Considerar la replicación del testigo al planificar las comparaciones.

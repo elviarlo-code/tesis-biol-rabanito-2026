@@ -7,11 +7,12 @@ on:
         description: 'Versión del Excel de evaluaciones (data/input/bases_de_datos_NN.xlsx)'
         required: true
         type: choice
-        default: '03'
+        default: '04'
         options:
           - '01'
           - '02'
           - '03'
+          - '04'
 
 permissions:
   contents: read
@@ -30,6 +31,9 @@ jobs:
         env:
           VERSION_EXCEL: ${{ inputs.version_excel }}
         run: python run_pipeline.py --version "$VERSION_EXCEL" --destino work/procesamiento
+      - name: Preparar el análisis por maceta
+        if: inputs.version_excel == '04'
+        run: python -m scripts.04_analisis_factorial --raiz work/procesamiento
       - name: Publicar productos
         uses: actions/upload-artifact@v4
         with:
@@ -37,6 +41,4 @@ jobs:
           if-no-files-found: error
           path: |
             work/procesamiento/data/processed/
-            work/procesamiento/outputs/tables/
-            work/procesamiento/outputs/figures/
-            work/procesamiento/outputs/reports/
+            work/procesamiento/outputs/

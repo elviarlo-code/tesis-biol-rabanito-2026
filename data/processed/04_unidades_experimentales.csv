@@ -3,27 +3,27 @@ T0C0R1,T0C0,testigo,C0,0,R1,NA,true,3,Cada repetición corresponde a una maceta.
 T1C1R1,T1C1,piña,C1,50,R1,BIO-T1,false,3,Cada repetición corresponde a una maceta.,T1
 T1C1R2,T1C1,piña,C1,50,R2,BIO-T1,false,3,Cada repetición corresponde a una maceta.,T1
 T1C1R3,T1C1,piña,C1,50,R3,BIO-T1,false,3,Cada repetición corresponde a una maceta.,T1
-T1C2R1,T1C2,piña,C2,100,R1,BIO-T1,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T4
-T1C2R2,T1C2,piña,C2,100,R2,BIO-T1,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T4
-T1C2R3,T1C2,piña,C2,100,R3,BIO-T1,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T4
-T1C3R1,T1C3,piña,C3,150,R1,BIO-T1,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T7
-T1C3R2,T1C3,piña,C3,150,R2,BIO-T1,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T7
-T1C3R3,T1C3,piña,C3,150,R3,BIO-T1,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T7
-T2C1R1,T2C1,plátano,C1,50,R1,BIO-T2,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T2
-T2C1R2,T2C1,plátano,C1,50,R2,BIO-T2,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T2
-T2C1R3,T2C1,plátano,C1,50,R3,BIO-T2,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T2
+T1C2R1,T1C2,piña,C2,100,R1,BIO-T1,false,3,Cada repetición corresponde a una maceta.,T4
+T1C2R2,T1C2,piña,C2,100,R2,BIO-T1,false,3,Cada repetición corresponde a una maceta.,T4
+T1C2R3,T1C2,piña,C2,100,R3,BIO-T1,false,3,Cada repetición corresponde a una maceta.,T4
+T1C3R1,T1C3,piña,C3,150,R1,BIO-T1,false,3,Cada repetición corresponde a una maceta.,T7
+T1C3R2,T1C3,piña,C3,150,R2,BIO-T1,false,3,Cada repetición corresponde a una maceta.,T7
+T1C3R3,T1C3,piña,C3,150,R3,BIO-T1,false,3,Cada repetición corresponde a una maceta.,T7
+T2C1R1,T2C1,plátano,C1,50,R1,BIO-T2,false,3,Cada repetición corresponde a una maceta.,T2
+T2C1R2,T2C1,plátano,C1,50,R2,BIO-T2,false,3,Cada repetición corresponde a una maceta.,T2
+T2C1R3,T2C1,plátano,C1,50,R3,BIO-T2,false,3,Cada repetición corresponde a una maceta.,T2
 T2C2R1,T2C2,plátano,C2,100,R1,BIO-T2,false,3,Cada repetición corresponde a una maceta.,T5
 T2C2R2,T2C2,plátano,C2,100,R2,BIO-T2,false,3,Cada repetición corresponde a una maceta.,T5
 T2C2R3,T2C2,plátano,C2,100,R3,BIO-T2,false,3,Cada repetición corresponde a una maceta.,T5
-T2C3R1,T2C3,plátano,C3,150,R1,BIO-T2,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T8
-T2C3R2,T2C3,plátano,C3,150,R2,BIO-T2,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T8
-T2C3R3,T2C3,plátano,C3,150,R3,BIO-T2,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T8
-T3C1R1,T3C1,papaya,C1,50,R1,BIO-T3,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T3
-T3C1R2,T3C1,papaya,C1,50,R2,BIO-T3,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T3
-T3C1R3,T3C1,papaya,C1,50,R3,BIO-T3,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T3
-T3C2R1,T3C2,papaya,C2,100,R1,BIO-T3,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T6
-T3C2R2,T3C2,papaya,C2,100,R2,BIO-T3,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T6
-T3C2R3,T3C2,papaya,C2,100,R3,BIO-T3,false,3,Cada repetición corresponde a una maceta. Código de tratamiento en revisión.,T6
+T2C3R1,T2C3,plátano,C3,150,R1,BIO-T2,false,3,Cada repetición corresponde a una maceta.,T8
+T2C3R2,T2C3,plátano,C3,150,R2,BIO-T2,false,3,Cada repetición corresponde a una maceta.,T8
+T2C3R3,T2C3,plátano,C3,150,R3,BIO-T2,false,3,Cada repetición corresponde a una maceta.,T8
+T3C1R1,T3C1,papaya,C1,50,R1,BIO-T3,false,3,Cada repetición corresponde a una maceta.,T3
+T3C1R2,T3C1,papaya,C1,50,R2,BIO-T3,false,3,Cada repetición corresponde a una maceta.,T3
+T3C1R3,T3C1,papaya,C1,50,R3,BIO-T3,false,3,Cada repetición corresponde a una maceta.,T3
+T3C2R1,T3C2,papaya,C2,100,R1,BIO-T3,false,3,Cada repetición corresponde a una maceta.,T6
+T3C2R2,T3C2,papaya,C2,100,R2,BIO-T3,false,3,Cada repetición corresponde a una maceta.,T6
+T3C2R3,T3C2,papaya,C2,100,R3,BIO-T3,false,3,Cada repetición corresponde a una maceta.,T6
 T3C3R1,T3C3,papaya,C3,150,R1,BIO-T3,false,3,Cada repetición corresponde a una maceta.,T9
 T3C3R2,T3C3,papaya,C3,150,R2,BIO-T3,false,3,Cada repetición corresponde a una maceta.,T9
 T3C3R3,T3C3,papaya,C3,150,R3,BIO-T3,false,3,Cada repetición corresponde a una maceta.,T9

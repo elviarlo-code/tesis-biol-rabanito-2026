@@ -10,13 +10,13 @@ El diseño declarado es completamente al azar, con arreglo factorial 3 × 3 y un
 
 El investigador confirmó que el tratamiento se asignó por maceta. Cada combinación factorial tiene tres macetas distintas, una por repetición, y cada maceta contiene tres plantas. La maceta es la unidad experimental y sus plantas son submuestras. Las fichas identifican 27 macetas factoriales y una unidad testigo `T0C0R1`.
 
-Los identificadores de la versión 03 derivan del biol, la concentración y la repetición de las fichas. Seis códigos del catálogo requieren confirmación con el registro original de asignación. [Bitácora de decisiones](decisiones_metodologicas.md#revisión-de-la-versión-03)
+Los identificadores derivan del biol, la concentración y la repetición de las fichas. En la versión 04 los diez códigos de tratamiento concuerdan con el catálogo. [Bitácora de decisiones](decisiones_metodologicas.md#revisión-de-la-versión-04)
 
 La caracterización química corresponde a un solo lote por fruta. Las tres muestras permiten describir los lotes ensayados. El efecto de fruta y la variabilidad entre lotes de la misma fruta no pueden estimarse por separado.
 
 ## Cronología
 
-El investigador confirmó la siembra el 5 de octubre de 2026, la primera aplicación el lunes 19 de octubre y la cosecha el 24 de noviembre, a los 50 días después de la siembra. La frecuencia de aplicación es semanal, cada lunes. Queda pendiente establecer si E01 ocurrió antes o después de la primera aplicación. La altura de planta y el diámetro del bulbo se registran en milímetros.
+El investigador confirmó la siembra el 5 de octubre de 2026, la primera aplicación el lunes 19 de octubre y la cosecha el 24 de noviembre, a los 50 días después de la siembra. La frecuencia de aplicación es semanal, cada lunes. Queda pendiente establecer si E01 ocurrió antes o después de la primera aplicación. La altura de planta se registra en milímetros. El diámetro del bulbo se registró en milímetros en las versiones anteriores y fue retirado de la versión 04.
 
 | Evaluación | Fecha | DDS |
 |---|---|---:|

@@ -1,5 +1,5 @@
 {
-  "version_excel_predeterminada": "03",
+  "version_excel_predeterminada": "04",
   "hojas": {"catalogo": "datos", "germinacion": "inst_001", "crecimiento": "inst_002", "cosecha": "inst _003", "cosecha_revisada": "inst _003_rev"},
   "fecha_siembra": "2026-10-05",
   "primera_aplicacion_biol": "2026-10-19",

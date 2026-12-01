@@ -31,7 +31,7 @@ El Excel entregado contiene cuatro hojas. `datos` es el catálogo. `inst_001`, `
 - **Crecimiento.** Las 504 combinaciones planta–fecha son únicas y ambas variables están completas. En 450 filas las dos medidas son positivas y en 54 ambas son cero con germinación negativa. P3 sigue figurando como testigo, con la etiqueta «PIÑA» en las filas 18 y 19 de `inst_002`.
 - **Cosecha.** Las 84 filas contienen valores para diámetro y longitud de raíz, diámetro del bulbo y peso fresco del bulbo. El peso fresco tiene 75 valores positivos y nueve ceros asociados con plantas que no germinaron. Sigue registrada una sola unidad testigo.
 
-Los factores de biol y concentración y la repetición por planta coinciden en las tres fichas. Estos campos se usan para construir el identificador normalizado de unidad. El código original de tratamiento se conserva en la base de unidades. Se documentan seis discrepancias que deben cotejarse con el registro original de asignación:
+Los factores de biol y concentración y la repetición por planta coinciden en las tres fichas. Estos campos se usan para construir el identificador normalizado de unidad. El código original de tratamiento se conserva en la base de unidades. El cotejo de la versión 03 documentó seis discrepancias entre el catálogo y las fichas.
 
 | Tratamiento | Combinación en `datos` | Combinación en las tres fichas |
 |---|---|---|
@@ -46,12 +46,20 @@ Los factores de biol y concentración y la repetición por planta coinciden en l
 
 El investigador confirmó la asignación del tratamiento por maceta. Las tres repeticiones de cada combinación factorial corresponden a tres macetas distintas con tres rabanitos por maceta. Por tanto, las macetas son las unidades experimentales y las plantas dentro de cada maceta son submuestras. El Excel ya registra las repeticiones con R1, R2 y R3 dentro de cada combinación factorial.
 
+## Revisión de la versión 04
+
+El catálogo corregido concuerda con las tres fichas para los códigos T0–T9. La cosecha conserva el diámetro y la longitud de raíz y los 84 pesos frescos. La columna de diámetro del bulbo fue retirada por el investigador. El CSV histórico conserva el campo como `NA` para esta versión.
+
+El rendimiento por maceta suma los tres pesos frescos registrados, incluidos los ceros de las plantas que no germinaron. La preparación reúne 27 macetas factoriales y una unidad testigo para descripción. La etiqueta «PIÑA» en dos filas de crecimiento de P3 sigue pendiente de revisión y corresponde al testigo. El ANOVA y Tukey se dejaron listos para ejecución explícita.
+
+La copia versionada conserva las celdas, fórmulas y caché del adjunto. Los metadatos de autor, ruta local e impresora y las capturas incrustadas se retiraron de la copia en Git. El original íntegro se conserva en `data/raw/`.
+
 ## Confirmaciones pendientes
 
 1. Orden de E01 respecto de la primera aplicación, aplicaciones efectivamente realizadas por unidad y confirmación específica del 23 de noviembre.
 2. Definir cómo se comparará el testigo, para el que se registró una unidad.
-3. Confirmar los seis códigos de tratamiento discrepantes y la etiqueta de P3. Registrar los cambios autorizados en `correcciones.csv`.
-4. Definir el tratamiento analítico de los ceros de las plantas que no germinaron al estimar rendimiento y tamaño de bulbo.
+3. Revisar la etiqueta de P3 en la ficha de crecimiento. Registrar el cambio autorizado en `correcciones.csv`.
+4. Definir la población de análisis si se estima el peso por bulbo producido.
 5. Solicitar al laboratorio la denominación e interpretación de «Cec», la base seca o húmeda de los nutrientes, la densidad y el método analítico. Los certificados consignan «Cec (milimhos/cm)» y rotulan C/N con «(%)». Se conservaron los valores numéricos tal como aparecen y queda pendiente aclarar esa rotulación. La caracterización mantiene nutrientes como porcentajes.
 6. Confirmar las categorías ambiguas de residuos, en particular «verde, pintón o maduro» para plátano, y documentar cualquier precisión.
 
