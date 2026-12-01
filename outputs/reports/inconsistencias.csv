@@ -1,0 +1,4 @@
+id_incidencia,codigo,gravedad,archivo,hoja,fila,descripcion,accion_recomendada
+INC-0001,ETIQUETA_BIOL,alta,bases_de_datos_04.xlsx,inst_002,18,P3: tipo de biol «PIÑA» incompatible con T0C0R1.,Contrastar las fichas originales con el investigador y registrar cualquier corrección.
+INC-0002,ETIQUETA_BIOL,alta,bases_de_datos_04.xlsx,inst_002,19,P3: tipo de biol «PIÑA» incompatible con T0C0R1.,Contrastar las fichas originales con el investigador y registrar cualquier corrección.
+INC-0003,REPETICIONES_DESIGUALES,media,bases_de_datos_04.xlsx,inst_001,4,T0C0: 1 unidad(es) registrada(s).,Considerar la replicación del testigo al planificar las comparaciones.

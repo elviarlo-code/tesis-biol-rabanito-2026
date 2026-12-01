@@ -1,0 +1,32 @@
+{
+  "version_excel_predeterminada": "04",
+  "hojas": {"catalogo": "datos", "germinacion": "inst_001", "crecimiento": "inst_002", "cosecha": "inst _003", "cosecha_revisada": "inst _003_rev"},
+  "fecha_siembra": "2026-10-05",
+  "primera_aplicacion_biol": "2026-10-19",
+  "estado_primera_aplicacion_biol": "confirmada por el investigador",
+  "frecuencia_aplicacion": "semanal",
+  "dia_aplicacion": "lunes",
+  "fecha_cosecha_confirmada": "2026-11-24",
+  "estado_fecha_cosecha": "confirmada por el investigador",
+  "duracion_experimento_dds": 50,
+  "unidades_medicion": {"altura_planta": "mm", "diametro_bulbo": "mm"},
+  "lotes_biol_por_tipo": 1,
+  "estado_orden_e01_y_primera_aplicacion": "pendiente de confirmación",
+  "tipos_biol": {"T0": "testigo", "T1": "piña", "T2": "plátano", "T3": "papaya"},
+  "codigos_biol_excel": {"P0": "T0", "PI": "T1", "PL": "T2", "PA": "T3"},
+  "dosis_ml_l": {"C0": 0, "C1": 50, "C2": 100, "C3": 150},
+  "repeticiones_factorial": 3,
+  "repeticiones_testigo": 1,
+  "unidad_experimental_confirmada": "maceta",
+  "plantas_por_ue": 3,
+  "plantas_esperadas": 84,
+  "evaluaciones": {
+    "2026-10-19": "E01",
+    "2026-10-24": "E02",
+    "2026-10-29": "E03",
+    "2026-11-03": "E04",
+    "2026-11-08": "E05",
+    "2026-11-13": "E06"
+  },
+  "rangos_preliminares_crecimiento": {"bases_de_datos_01.xlsx": [[402, 455], [456, 509], [566, 619]]}
+}
