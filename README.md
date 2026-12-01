@@ -41,6 +41,7 @@ En **Actions**, abrir **Procesar datos experimentales**, pulsar **Run workflow**
 | [Reportes](outputs/reports/) | Libro Excel, cuatro CSV de incidencias, duplicados, pendientes y disponibilidad, y manifiesto JSON de procedencia. |
 | [Tablas](outputs/tables/) y [figuras](outputs/figures/) | Caracterización de los residuos, materiales, volumen, química e indicadores descriptivos. |
 | [Preparación factorial](outputs/analisis/) | Rendimiento en gramos por maceta y manifiesto del análisis. |
+| [Tablas factoriales](outputs/tables/factorial/) y [gráficos factoriales](outputs/figures/factorial/) | ANOVA, comparaciones de Tukey, medias por combinación y diagnóstico del modelo. |
 | [Plantillas](data/templates/) | Correcciones autorizadas, confirmación de aplicaciones, registro complementario de cosecha y residuos. |
 
 La base normalizada de crecimiento conserva la procedencia y un estado para el seguimiento de cada fila. Cuando una clave planta–fecha se repite, todas sus filas quedan en revisión y se conservan en la importación local hasta resolver su validez. El reporte separa las coincidencias que requieren inspección de las claves repetidas.
@@ -61,4 +62,4 @@ Después de procesar el Excel y revisar la preparación, ejecutar el análisis e
 python -m scripts.04_analisis_factorial --ejecutar
 ```
 
-Los resultados se escriben localmente en `outputs/analisis/resultados_factoriales/`. Consultar el [plan estadístico](docs/plan_estadistico.md) para ver las comparaciones y sus supuestos.
+La ejecución genera [tablas](outputs/tables/factorial/), [gráficos](outputs/figures/factorial/) y un [resumen con la procedencia](outputs/reports/factorial/resumen.json). Los archivos versionados corresponden al Excel 04. El [plan estadístico](docs/plan_estadistico.md) documenta las comparaciones y sus supuestos.

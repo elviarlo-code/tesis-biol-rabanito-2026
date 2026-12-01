@@ -37,7 +37,7 @@ def test_preparacion_exige_pesos_completos_y_conserva_testigo(tmp_path):
     assert {r["rendimiento_g_maceta"] for r in filas} == {18}
     assert {r["plantas_no_germinadas"] for r in filas} == {1}
     assert (tmp_path / "outputs/analisis/preparacion_factorial.json").is_file()
-    assert not (tmp_path / "outputs/analisis/resultados_factoriales").exists()
+    assert not (tmp_path / "outputs/tables/factorial").exists()
     cosecha[-1]["peso_fresco_bulbo_g"] = None
     escribir_csv(bases / "07_cosecha.csv", ESQUEMAS["07_cosecha"], cosecha)
     with pytest.raises(ValueError, match="Falta el peso fresco"):
@@ -51,8 +51,9 @@ def test_anova_balanceado_y_familias_tukey(tmp_path, efecto_interaccion):
     filas = [{"tratamiento": "TESTIGO", "es_testigo": True, analisis.RESPUESTA: 10000}]
     for i, biol in enumerate(("piña", "plátano", "papaya")):
         for j, dosis in enumerate((50, 100, 150)):
-            for ruido in (-2, 0, 2):
+            for repeticion, ruido in enumerate((-2, 0, 2), 1):
                 filas.append({
+                    "id_ue": f"T{i + 1}C{j + 1}R{repeticion}",
                     "tratamiento": f"T{i + 1}C{j + 1}", "tipo_biol": biol, "dosis_ml_l": dosis,
                     "es_testigo": False, analisis.RESPUESTA: 20 + 4 * i + 2 * j + efecto_interaccion * i * j + ruido,
                 })
@@ -60,7 +61,8 @@ def test_anova_balanceado_y_familias_tukey(tmp_path, efecto_interaccion):
     anova = leer_csv(salida / "anova.csv")
     comparaciones = leer_csv(salida / "tukey.csv")
     supuestos = leer_csv(salida / "supuestos.csv")
-    p_interaccion = json.loads((salida / "resumen.json").read_text())["p_interaccion"]
+    resumen = json.loads((tmp_path / "outputs/reports/factorial/resumen.json").read_text())
+    p_interaccion = resumen["p_interaccion"]
     assert {r["termino"]: int(r["gl"]) for r in anova} == {"biol": 2, "dosis": 2, "biol × dosis": 4, "residual": 18}
     familias = Counter(r["familia"] for r in comparaciones)
     assert familias["tratamiento"] == 36
@@ -69,3 +71,10 @@ def test_anova_balanceado_y_familias_tukey(tmp_path, efecto_interaccion):
     assert (p_interaccion < analisis.ALFA) == bool(efecto_interaccion)
     assert all(0 <= float(r["p_ajustado"]) <= 1 for r in comparaciones)
     assert len(supuestos) == 2
+    assert len(leer_csv(salida / "residuos.csv")) == 27
+    assert all(r["n_macetas"] == "3" for r in leer_csv(salida / "medias_por_combinacion.csv"))
+    figuras = tmp_path / "outputs/figures/factorial"
+    esperadas = {"interaccion_biol_dosis.png", "tukey_combinaciones.png", "diagnosticos.png"}
+    if efecto_interaccion == 0:
+        esperadas.add("tukey_factores.png")
+    assert {p.name for p in figuras.glob("*.png")} == esperadas

@@ -180,17 +180,49 @@ def ajustar(filas, alfa=ALFA):
             "prueba": nombre, "estadistico": float(prueba.statistic) if isfinite(prueba.statistic) else None,
             "p": float(prueba.pvalue) if isfinite(prueba.pvalue) else None,
         })
-    return terminos, comparaciones, supuestos, interaccion
+    medias = (
+        tabla.groupby(["tratamiento", "tipo_biol", "dosis_ml_l"])[RESPUESTA]
+        .agg(n_macetas="size", media_g_maceta="mean", de_g_maceta="std", minimo_g_maceta="min", maximo_g_maceta="max")
+        .reset_index()
+        .to_dict("records")
+    )
+    residuos = tabla[["id_ue", "tratamiento", RESPUESTA]].assign(
+        ajustado_g_maceta=modelo.fittedvalues, residuo_g_maceta=modelo.resid,
+    ).to_dict("records")
+    return {
+        "anova": terminos, "tukey": comparaciones, "supuestos": supuestos,
+        "p_interaccion": interaccion, "medias": medias, "residuos": residuos,
+    }
 
 
 def ejecutar_analisis(raiz, filas, preparacion):
-    anova, comparaciones, supuestos, interaccion = ajustar(filas, preparacion["alfa"])
-    destino = raiz / "outputs/analisis/resultados_factoriales"
-    escribir_csv(destino / "anova.csv", "termino suma_cuadrados gl cuadrado_medio f p eta_cuadrado_parcial", anova)
-    escribir_csv(destino / "tukey.csv", CAMPOS_TUKEY, comparaciones)
-    escribir_csv(destino / "supuestos.csv", "prueba estadistico p", supuestos)
-    guardar_json(destino / "resumen.json", {**preparacion, "p_interaccion": interaccion})
-    return destino
+    from scripts.graficos_factorial import graficar
+
+    alfa = preparacion["alfa"]
+    resultados = ajustar(filas, alfa)
+    tablas = raiz / "outputs/tables/factorial"
+    escribir_csv(tablas / "anova.csv", "termino suma_cuadrados gl cuadrado_medio f p eta_cuadrado_parcial", resultados["anova"])
+    escribir_csv(tablas / "tukey.csv", CAMPOS_TUKEY, resultados["tukey"])
+    escribir_csv(tablas / "supuestos.csv", "prueba estadistico p", resultados["supuestos"])
+    escribir_csv(
+        tablas / "medias_por_combinacion.csv",
+        "tratamiento tipo_biol dosis_ml_l n_macetas media_g_maceta de_g_maceta minimo_g_maceta maximo_g_maceta",
+        resultados["medias"],
+    )
+    escribir_csv(
+        tablas / "residuos.csv", f"id_ue tratamiento {RESPUESTA} ajustado_g_maceta residuo_g_maceta",
+        resultados["residuos"],
+    )
+    graficar(resultados, raiz / "outputs/figures/factorial", alfa)
+    resumen = {
+        **preparacion,
+        "p_interaccion": resultados["p_interaccion"],
+        "efectos_significativos": [r["termino"] for r in resultados["anova"] if r["p"] is not None and r["p"] < alfa],
+        "comparaciones_tukey": len(resultados["tukey"]),
+        "comparaciones_tukey_significativas": sum(r["p_ajustado"] < alfa for r in resultados["tukey"]),
+    }
+    guardar_json(raiz / "outputs/reports/factorial/resumen.json", resumen)
+    return tablas
 
 
 def main():
@@ -202,7 +234,8 @@ def main():
         filas, resumen = preparar(opciones.raiz, configuracion())
         if opciones.ejecutar:
             destino = ejecutar_analisis(opciones.raiz, filas, resumen)
-            print(f"Resultados factoriales en {destino}")
+            print(f"Tablas factoriales en {destino}")
+            print(f"Figuras factoriales en {opciones.raiz / 'outputs/figures/factorial'}")
         else:
             print(f"Base preparada con {resumen['macetas_factoriales']} macetas factoriales "
                   f"y {resumen['macetas_testigo']} del testigo para descripción.")

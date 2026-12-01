@@ -50,7 +50,7 @@ El investigador confirmó la asignación del tratamiento por maceta. Las tres re
 
 El catálogo corregido concuerda con las tres fichas para los códigos T0–T9. La cosecha conserva el diámetro y la longitud de raíz y los 84 pesos frescos. La columna de diámetro del bulbo fue retirada por el investigador. El CSV histórico conserva el campo como `NA` para esta versión.
 
-El rendimiento por maceta suma los tres pesos frescos registrados, incluidos los ceros de las plantas que no germinaron. La preparación reúne 27 macetas factoriales y una unidad testigo para descripción. La etiqueta «PIÑA» en dos filas de crecimiento de P3 sigue pendiente de revisión y corresponde al testigo. El ANOVA y Tukey se dejaron listos para ejecución explícita.
+El rendimiento por maceta suma los tres pesos frescos registrados, incluidos los ceros de las plantas que no germinaron. La preparación reúne 27 macetas factoriales y una unidad testigo para descripción. La etiqueta «PIÑA» en dos filas de crecimiento de P3 sigue pendiente de revisión y corresponde al testigo. El ANOVA factorial y Tukey se ejecutaron con las 27 macetas factoriales de la versión 04. [Resultados](../outputs/tables/factorial/)
 
 La copia versionada conserva las celdas, fórmulas y caché del adjunto. Los metadatos de autor, ruta local e impresora y las capturas incrustadas se retiraron de la copia en Git. El original íntegro se conserva en `data/raw/`.
 
